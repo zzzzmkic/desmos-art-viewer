@@ -1,0 +1,976 @@
+{
+ "version": 1,
+ "title": "图片转 Desmos：灰色动漫人像（分层矢量 + 墨线）",
+ "viewport": {
+  "xmin": -10,
+  "xmax": 10,
+  "ymin": -10,
+  "ymax": 10
+ },
+ "expressions": [
+  {
+   "id": "base",
+   "latex": "\\operatorname{polygon}\\left(\\left(-10.10,10.10\\right),\\left(10.10,10.10\\right),\\left(10.10,-10.10\\right),\\left(-10.10,-10.10\\right)\\right)",
+   "color": "#ffffff",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u1",
+   "latex": "\\operatorname{polygon}\\left(\\left(-9.87,9.99\\right),\\left(-4.83,9.99\\right),\\left(-4.56,9.37\\right),\\left(-4.20,9.37\\right),\\left(-3.93,9.68\\right),\\left(-3.45,9.59\\right),\\left(-4.36,8.67\\right),\\left(-4.39,8.25\\right),\\left(-4.68,8.03\\right),\\left(-5.04,6.95\\right),\\left(-5.32,6.75\\right),\\left(-5.33,6.36\\right),\\left(-5.63,6.15\\right),\\left(-5.49,5.92\\right),\\left(-5.11,5.95\\right),\\left(-4.87,6.24\\right),\\left(-4.37,6.07\\right),\\left(-4.37,4.24\\right),\\left(-4.71,3.87\\right),\\left(-4.68,2.25\\right),\\left(-4.45,2.20\\right),\\left(-3.63,3.12\\right),\\left(-3.12,2.28\\right),\\left(-3.13,1.39\\right),\\left(-3.43,1.16\\right),\\left(-3.48,0.69\\right),\\left(-4.39,-0.15\\right),\\left(-4.39,-1.41\\right),\\left(-4.07,-1.72\\right),\\left(-4.08,-3.57\\right),\\left(-3.76,-3.88\\right),\\left(-3.75,-4.87\\right),\\left(-3.99,-4.97\\right),\\left(-4.51,-4.37\\right),\\left(-4.96,-4.43\\right),\\left(-5.00,-6.39\\right),\\left(-5.32,-6.76\\right),\\left(-4.59,-7.49\\right),\\left(-4.13,-7.55\\right),\\left(-3.67,-8.11\\right),\\left(-3.21,-8.16\\right),\\left(-2.40,-9.05\\right),\\left(-1.97,-9.09\\right),\\left(-1.29,-9.93\\right),\\left(-2.36,-9.99\\right),\\left(-2.89,-9.40\\right),\\left(-3.35,-9.35\\right),\\left(-3.85,-8.76\\right),\\left(-4.27,-8.73\\right),\\left(-4.47,-8.45\\right),\\left(-4.88,-8.43\\right),\\left(-5.79,-7.80\\right),\\left(-6.49,-7.84\\right),\\left(-6.56,-8.33\\right),\\left(-6.01,-8.48\\right),\\left(-4.73,-9.73\\right),\\left(-4.79,-9.99\\right),\\left(-9.99,-9.87\\right),\\left(-10.00,-6.15\\right),\\left(-9.68,-5.81\\right),\\left(-10.00,-5.41\\right),\\left(-9.88,9.97\\right)\\right)",
+   "color": "#050505",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u2",
+   "latex": "\\operatorname{polygon}\\left(\\left(-4.08,10.00\\right),\\left(-2.82,9.89\\right),\\left(-4.08,7.64\\right),\\left(-4.05,3.51\\right),\\left(-3.81,3.47\\right),\\left(-2.70,4.68\\right),\\left(-2.09,3.44\\right),\\left(-1.57,3.85\\right),\\left(-1.42,4.37\\right),\\left(-0.69,4.08\\right),\\left(-0.61,5.20\\right),\\left(-0.09,5.61\\right),\\left(1.55,2.71\\right),\\left(2.15,0.08\\right),\\left(1.74,-0.29\\right),\\left(1.39,-0.29\\right),\\left(-0.06,1.55\\right),\\left(-0.54,1.28\\right),\\left(-1.24,2.32\\right),\\left(-1.34,3.44\\right),\\left(-1.86,3.03\\right),\\left(-1.89,2.61\\right),\\left(-2.20,2.35\\right),\\left(-2.20,1.69\\right),\\left(-2.94,0.64\\right),\\left(-3.44,0.80\\right),\\left(-3.41,1.16\\right),\\left(-3.12,1.39\\right),\\left(-3.10,2.29\\right),\\left(-3.49,3.11\\right),\\left(-4.44,2.23\\right),\\left(-4.68,2.28\\right),\\left(-4.69,3.88\\right),\\left(-4.37,4.27\\right),\\left(-4.38,6.12\\right),\\left(-4.88,6.25\\right),\\left(-5.10,5.96\\right),\\left(-5.49,5.93\\right),\\left(-5.61,6.13\\right),\\left(-5.01,6.97\\right),\\left(-4.34,8.67\\right),\\left(-3.45,9.48\\right),\\left(-3.77,9.69\\right),\\left(-4.20,9.39\\right),\\left(-4.61,9.41\\right),\\left(-4.65,9.92\\right),\\left(-4.09,9.99\\right)\\right)",
+   "color": "#292929",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u3",
+   "latex": "\\operatorname{polygon}\\left(\\left(9.81,-0.01\\right),\\left(10.01,-0.21\\right),\\left(9.97,-4.61\\right),\\left(9.77,-4.67\\right),\\left(9.55,-4.37\\right),\\left(8.59,-4.37\\right),\\left(8.29,-4.05\\right),\\left(6.70,-4.04\\right),\\left(6.55,-4.19\\right),\\left(6.59,-4.33\\right),\\left(6.86,-4.49\\right),\\left(6.90,-4.93\\right),\\left(7.17,-5.11\\right),\\left(7.21,-5.55\\right),\\left(7.78,-6.03\\right),\\left(7.81,-6.44\\right),\\left(8.09,-6.64\\right),\\left(8.11,-7.05\\right),\\left(8.42,-7.31\\right),\\left(8.41,-7.75\\right),\\left(8.21,-7.79\\right),\\left(7.09,-6.57\\right),\\left(6.67,-6.55\\right),\\left(6.49,-6.28\\right),\\left(6.06,-6.24\\right),\\left(5.67,-5.88\\right),\\left(5.63,-5.15\\right),\\left(5.35,-4.92\\right),\\left(5.31,-4.57\\right),\\left(5.63,-4.23\\right),\\left(5.63,-3.25\\right),\\left(5.93,-3.03\\right),\\left(5.95,-2.61\\right),\\left(6.27,-2.27\\right),\\left(6.46,-2.20\\right),\\left(6.55,-2.28\\right),\\left(6.55,-2.99\\right),\\left(6.85,-3.24\\right),\\left(6.87,-3.65\\right),\\left(7.10,-3.73\\right),\\left(7.22,-3.51\\right),\\left(7.18,-2.08\\right),\\left(7.50,-1.75\\right),\\left(7.53,-1.00\\right),\\left(7.78,-1.00\\right),\\left(7.90,-1.55\\right),\\left(8.33,-1.56\\right),\\left(8.45,-1.40\\right),\\left(8.46,-1.03\\right),\\left(9.29,-0.92\\right),\\left(9.41,-0.39\\right),\\left(9.79,-0.03\\right)\\right)",
+   "color": "#292929",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u4",
+   "latex": "\\operatorname{polygon}\\left(\\left(-3.63,-4.08\\right),\\left(-3.43,-4.18\\right),\\left(-3.40,-4.61\\right),\\left(-2.90,-5.01\\right),\\left(-2.82,-5.20\\right),\\left(-2.94,-5.32\\right),\\left(-3.91,-5.32\\right),\\left(-4.36,-5.70\\right),\\left(-4.36,-5.86\\right),\\left(-4.07,-6.06\\right),\\left(-4.07,-6.73\\right),\\left(-1.91,-8.81\\right),\\left(-1.91,-9.00\\right),\\left(-2.39,-9.04\\right),\\left(-3.22,-8.14\\right),\\left(-3.65,-8.10\\right),\\left(-4.15,-7.52\\right),\\left(-4.61,-7.46\\right),\\left(-4.75,-7.22\\right),\\left(-5.28,-6.80\\right),\\left(-5.27,-6.62\\right),\\left(-5.06,-6.52\\right),\\left(-4.98,-6.34\\right),\\left(-4.98,-4.48\\right),\\left(-4.87,-4.38\\right),\\left(-4.51,-4.38\\right),\\left(-3.87,-5.00\\right),\\left(-3.73,-4.86\\right),\\left(-3.76,-4.25\\right),\\left(-3.65,-4.09\\right)\\right)",
+   "color": "#292929",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u5",
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.57,10.00\\right),\\left(-1.30,9.96\\right),\\left(-1.26,9.79\\right),\\left(-1.84,9.32\\right),\\left(-1.90,8.84\\right),\\left(-2.18,8.64\\right),\\left(-2.22,8.20\\right),\\left(-2.50,8.00\\right),\\left(-2.50,7.33\\right),\\left(-2.81,7.08\\right),\\left(-2.82,6.40\\right),\\left(-2.66,6.24\\right),\\left(-2.28,6.27\\right),\\left(-2.13,6.83\\right),\\left(-1.80,7.16\\right),\\left(-1.58,7.12\\right),\\left(-1.55,6.36\\right),\\left(-1.41,6.24\\right),\\left(-0.97,6.17\\right),\\left(-0.94,5.45\\right),\\left(-0.63,5.17\\right),\\left(-0.65,4.13\\right),\\left(-0.86,4.09\\right),\\left(-1.09,4.39\\right),\\left(-1.45,4.37\\right),\\left(-1.57,4.23\\right),\\left(-1.59,3.83\\right),\\left(-1.96,3.47\\right),\\left(-2.17,3.52\\right),\\left(-2.18,3.93\\right),\\left(-2.45,4.12\\right),\\left(-2.50,4.33\\right),\\left(-2.45,4.65\\right),\\left(-2.17,4.81\\right),\\left(-2.16,5.25\\right),\\left(-1.85,5.47\\right),\\left(-1.86,5.83\\right),\\left(-2.06,5.95\\right),\\left(-2.21,5.80\\right),\\left(-2.22,5.37\\right),\\left(-2.51,5.19\\right),\\left(-2.54,4.73\\right),\\left(-2.73,4.68\\right),\\left(-3.83,3.47\\right),\\left(-4.06,3.57\\right),\\left(-4.05,7.68\\right),\\left(-3.75,7.92\\right),\\left(-3.72,8.36\\right),\\left(-3.44,8.56\\right),\\left(-3.41,8.97\\right),\\left(-3.13,9.17\\right),\\left(-3.09,9.61\\right),\\left(-2.73,9.96\\right),\\left(-1.58,9.99\\right)\\right)",
+   "color": "#494949",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u6",
+   "latex": "\\operatorname{polygon}\\left(\\left(-3.13,-5.31\\right),\\left(-2.52,-5.39\\right),\\left(-2.57,-5.61\\right),\\left(-3.09,-5.70\\right),\\left(-3.12,-6.14\\right),\\left(-2.23,-6.94\\right),\\left(-2.17,-7.41\\right),\\left(-1.80,-7.78\\right),\\left(-1.28,-7.89\\right),\\left(-1.25,-8.30\\right),\\left(-0.87,-8.71\\right),\\left(-0.41,-8.77\\right),\\left(0.19,-9.38\\right),\\left(0.59,-8.99\\right),\\left(0.65,-8.50\\right),\\left(0.91,-8.49\\right),\\left(0.96,-8.95\\right),\\left(1.24,-9.19\\right),\\left(1.20,-9.93\\right),\\left(-0.83,-9.97\\right),\\left(-4.03,-6.79\\right),\\left(-4.05,-6.07\\right),\\left(-4.35,-5.86\\right),\\left(-4.33,-5.69\\right),\\left(-3.92,-5.33\\right),\\left(-3.15,-5.33\\right)\\right)",
+   "color": "#494949",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u7",
+   "latex": "\\operatorname{polygon}\\left(\\left(8.26,10.00\\right),\\left(9.87,9.99\\right),\\left(9.99,9.85\\right),\\left(9.98,4.45\\right),\\left(9.81,4.39\\right),\\left(9.69,4.51\\right),\\left(9.69,5.17\\right),\\left(9.38,5.47\\right),\\left(9.38,6.13\\right),\\left(9.07,6.39\\right),\\left(9.07,7.36\\right),\\left(8.75,7.65\\right),\\left(8.75,8.28\\right),\\left(9.05,8.49\\right),\\left(9.07,8.63\\right),\\left(8.47,9.15\\right),\\left(8.45,9.55\\right),\\left(8.14,9.81\\right),\\left(8.25,9.99\\right)\\right)",
+   "color": "#494949",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u8",
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.11,9.99\\right),\\left(2.36,9.99\\right),\\left(2.48,9.89\\right),\\left(2.51,9.16\\right),\\left(2.79,8.97\\right),\\left(2.82,8.56\\right),\\left(3.08,8.37\\right),\\left(3.13,7.95\\right),\\left(3.43,7.68\\right),\\left(3.45,6.99\\right),\\left(3.73,6.76\\right),\\left(3.76,6.35\\right),\\left(4.06,6.13\\right),\\left(3.73,5.76\\right),\\left(3.75,4.21\\right),\\left(3.43,3.92\\right),\\left(3.41,2.96\\right),\\left(3.68,2.83\\right),\\left(3.76,3.32\\right),\\left(3.96,3.43\\right),\\left(4.34,3.04\\right),\\left(4.38,2.71\\right),\\left(3.76,2.09\\right),\\left(3.70,1.61\\right),\\left(3.24,1.56\\right),\\left(3.12,1.36\\right),\\left(3.17,0.68\\right),\\left(3.95,0.63\\right),\\left(4.04,0.39\\right),\\left(3.59,0.31\\right),\\left(3.38,0.04\\right),\\left(3.19,0.04\\right),\\left(2.82,0.47\\right),\\left(2.83,1.39\\right),\\left(2.71,1.56\\right),\\left(2.51,1.47\\right),\\left(2.47,1.01\\right),\\left(2.22,1.00\\right),\\left(2.18,1.44\\right),\\left(1.88,1.71\\right),\\left(1.87,2.40\\right),\\left(1.60,2.57\\right),\\left(1.56,3.01\\right),\\left(1.25,3.27\\right),\\left(1.25,3.93\\right),\\left(0.96,4.16\\right),\\left(0.95,4.53\\right),\\left(0.64,4.80\\right),\\left(0.62,5.21\\right),\\left(-0.09,5.92\\right),\\left(-0.53,5.92\\right),\\left(-0.64,5.40\\right),\\left(-0.88,5.35\\right),\\left(-0.93,6.12\\right),\\left(-1.53,6.33\\right),\\left(-1.53,7.00\\right),\\left(-1.70,7.20\\right),\\left(-2.17,6.79\\right),\\left(-2.25,6.29\\right),\\left(-2.77,6.33\\right),\\left(-2.80,7.05\\right),\\left(-2.49,7.33\\right),\\left(-2.48,8.03\\right),\\left(-2.21,8.20\\right),\\left(-2.17,8.64\\right),\\left(-1.87,8.89\\right),\\left(-1.85,9.28\\right),\\left(-1.12,9.97\\right)\\right)",
+   "color": "#727272",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u9",
+   "latex": "\\operatorname{polygon}\\left(\\left(8.24,9.67\\right),\\left(9.05,8.65\\right),\\left(8.74,8.30\\right),\\left(8.73,7.69\\right),\\left(9.04,7.41\\right),\\left(9.05,6.41\\right),\\left(9.98,4.23\\right),\\left(10.01,1.77\\right),\\left(9.69,1.66\\right),\\left(9.37,3.33\\right),\\left(9.05,3.99\\right),\\left(8.76,3.99\\right),\\left(8.73,2.38\\right),\\left(9.05,1.98\\right),\\left(8.73,1.69\\right),\\left(8.74,0.14\\right),\\left(8.45,-0.11\\right),\\left(8.33,-0.93\\right),\\left(8.04,-0.01\\right),\\left(7.52,-0.39\\right),\\left(7.17,-1.11\\right),\\left(7.16,-2.43\\right),\\left(6.88,-2.39\\right),\\left(6.84,-1.63\\right),\\left(6.28,-1.47\\right),\\left(6.25,-0.78\\right),\\left(6.57,-0.49\\right),\\left(6.89,1.49\\right),\\left(8.00,1.25\\right),\\left(8.12,2.09\\right),\\left(5.88,4.35\\right),\\left(5.38,3.78\\right),\\left(4.05,5.73\\right),\\left(4.32,5.90\\right),\\left(5.45,4.99\\right),\\left(6.48,5.02\\right),\\left(6.57,5.49\\right),\\left(5.93,6.45\\right),\\left(5.93,7.06\\right),\\left(6.21,7.14\\right),\\left(6.29,6.63\\right),\\left(7.18,5.78\\right),\\left(6.88,5.15\\right),\\left(6.88,3.86\\right),\\left(7.74,3.14\\right),\\left(7.82,3.90\\right),\\left(7.49,4.55\\right),\\left(8.12,4.45\\right),\\left(8.14,5.73\\right),\\left(7.52,6.67\\right),\\left(7.17,7.95\\right),\\left(7.38,8.11\\right),\\left(7.69,7.81\\right),\\left(8.12,8.21\\right),\\left(7.81,9.21\\right),\\left(8.22,9.66\\right)\\right)",
+   "color": "#727272",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u10",
+   "latex": "\\operatorname{polygon}\\left(\\left(-2.38,-5.33\\right),\\left(-2.18,-5.45\\right),\\left(-2.16,-5.86\\right),\\left(-0.87,-7.15\\right),\\left(-0.40,-7.22\\right),\\left(0.41,-8.11\\right),\\left(0.92,-8.21\\right),\\left(0.90,-8.38\\right),\\left(0.62,-8.58\\right),\\left(0.58,-9.01\\right),\\left(0.24,-9.35\\right),\\left(0.09,-9.35\\right),\\left(-0.40,-8.77\\right),\\left(-0.82,-8.74\\right),\\left(-1.22,-8.35\\right),\\left(-1.31,-7.85\\right),\\left(-1.79,-7.78\\right),\\left(-2.16,-7.41\\right),\\left(-2.22,-6.94\\right),\\left(-3.12,-6.05\\right),\\left(-3.04,-5.66\\right),\\left(-2.64,-5.63\\right),\\left(-2.39,-5.34\\right)\\right)",
+   "color": "#727272",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u11",
+   "latex": "\\operatorname{polygon}\\left(\\left(4.19,10.00\\right),\\left(7.46,9.95\\right),\\left(7.47,9.76\\right),\\left(7.18,9.55\\right),\\left(7.18,9.16\\right),\\left(7.37,9.05\\right),\\left(7.57,9.33\\right),\\left(7.75,9.35\\right),\\left(7.83,9.16\\right),\\left(7.81,8.57\\right),\\left(8.10,8.36\\right),\\left(8.11,8.24\\right),\\left(7.67,7.81\\right),\\left(7.23,8.19\\right),\\left(7.11,8.44\\right),\\left(6.93,8.43\\right),\\left(6.86,8.23\\right),\\left(7.15,8.05\\right),\\left(7.18,7.64\\right),\\left(7.50,7.35\\right),\\left(7.50,6.68\\right),\\left(7.78,6.48\\right),\\left(7.82,6.04\\right),\\left(8.11,5.80\\right),\\left(8.10,4.45\\right),\\left(7.90,4.40\\right),\\left(7.54,4.76\\right),\\left(7.50,5.20\\right),\\left(7.19,5.45\\right),\\left(7.18,5.84\\right),\\left(6.30,6.64\\right),\\left(6.25,7.11\\right),\\left(6.02,7.21\\right),\\left(5.82,7.52\\right),\\left(5.66,7.47\\right),\\left(5.62,7.29\\right),\\left(5.90,7.12\\right),\\left(5.93,6.40\\right),\\left(6.25,6.11\\right),\\left(6.26,5.72\\right),\\left(6.55,5.49\\right),\\left(6.57,5.17\\right),\\left(6.47,5.03\\right),\\left(5.43,5.01\\right),\\left(5.22,5.29\\right),\\left(4.75,5.36\\right),\\left(3.78,6.33\\right),\\left(3.75,6.75\\right),\\left(3.45,7.00\\right),\\left(3.43,7.71\\right),\\left(3.17,7.88\\right),\\left(3.11,8.35\\right),\\left(2.85,8.52\\right),\\left(2.81,8.96\\right),\\left(2.51,9.20\\right),\\left(2.50,9.79\\right),\\left(2.63,9.99\\right),\\left(3.65,9.97\\right),\\left(3.79,9.43\\right),\\left(4.87,8.43\\right),\\left(5.02,8.56\\right),\\left(4.99,8.96\\right),\\left(4.10,9.76\\right),\\left(4.18,9.99\\right)\\right)",
+   "color": "#888888",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u12",
+   "latex": "\\operatorname{polygon}\\left(\\left(2.96,-7.20\\right),\\left(4.54,-7.20\\right),\\left(4.97,-7.59\\right),\\left(5.00,-8.00\\right),\\left(5.28,-8.20\\right),\\left(5.32,-8.64\\right),\\left(5.61,-8.90\\right),\\left(5.58,-9.92\\right),\\left(3.85,-9.98\\right),\\left(3.74,-9.79\\right),\\left(3.73,-9.15\\right),\\left(3.04,-8.45\\right),\\left(2.64,-8.43\\right),\\left(2.42,-8.16\\right),\\left(1.92,-8.07\\right),\\left(1.94,-7.84\\right),\\left(2.42,-7.78\\right),\\left(2.94,-7.22\\right)\\right)",
+   "color": "#888888",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u13",
+   "latex": "\\operatorname{polygon}\\left(\\left(-2.20,-1.56\\right),\\left(-1.97,-1.58\\right),\\left(-1.88,-1.70\\right),\\left(-2.20,-2.03\\right),\\left(-2.19,-2.66\\right),\\left(-1.89,-2.92\\right),\\left(-1.85,-3.36\\right),\\left(-1.57,-3.56\\right),\\left(-1.54,-3.98\\right),\\left(0.71,-6.23\\right),\\left(1.43,-6.26\\right),\\left(1.64,-6.54\\right),\\left(2.10,-6.59\\right),\\left(2.47,-6.95\\right),\\left(2.46,-7.12\\right),\\left(2.04,-7.48\\right),\\left(1.33,-7.46\\right),\\left(0.85,-6.90\\right),\\left(0.40,-6.84\\right),\\left(-1.52,-4.94\\right),\\left(-1.56,-4.51\\right),\\left(-2.16,-3.98\\right),\\left(-2.19,-3.56\\right),\\left(-2.49,-3.31\\right),\\left(-2.52,-2.60\\right),\\left(-2.80,-2.36\\right),\\left(-2.77,-1.95\\right),\\left(-2.41,-1.60\\right),\\left(-2.21,-1.58\\right)\\right)",
+   "color": "#eaeaea",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "u14",
+   "latex": "\\operatorname{polygon}\\left(\\left(4.83,-0.01\\right),\\left(5.17,-0.01\\right),\\left(5.29,-0.13\\right),\\left(5.31,-1.04\\right),\\left(4.68,-1.67\\right),\\left(4.69,-1.80\\right),\\left(4.97,-1.97\\right),\\left(5.00,-2.31\\right),\\left(4.71,-2.57\\right),\\left(4.67,-3.01\\right),\\left(4.40,-3.19\\right),\\left(4.35,-3.51\\right),\\left(4.43,-3.71\\right),\\left(4.88,-3.75\\right),\\left(4.99,-3.95\\right),\\left(4.69,-4.16\\right),\\left(4.65,-4.60\\right),\\left(4.07,-5.09\\right),\\left(4.03,-5.53\\right),\\left(2.67,-6.85\\right),\\left(2.32,-6.87\\right),\\left(2.19,-6.73\\right),\\left(2.49,-6.44\\right),\\left(2.49,-6.04\\right),\\left(2.35,-5.93\\right),\\left(1.99,-5.93\\right),\\left(1.88,-5.81\\right),\\left(2.00,-5.61\\right),\\left(2.47,-5.55\\right),\\left(2.48,-5.08\\right),\\left(2.36,-4.99\\right),\\left(1.71,-4.99\\right),\\left(1.44,-5.29\\right),\\left(1.03,-5.32\\right),\\left(0.92,-5.48\\right),\\left(0.95,-5.83\\right),\\left(1.48,-5.95\\right),\\left(1.55,-6.15\\right),\\left(1.41,-6.25\\right),\\left(0.73,-6.23\\right),\\left(-1.53,-3.97\\right),\\left(-1.56,-3.56\\right),\\left(-1.83,-3.37\\right),\\left(-1.88,-2.92\\right),\\left(-2.17,-2.68\\right),\\left(-2.13,-1.93\\right),\\left(-1.17,-0.97\\right),\\left(-0.47,-0.95\\right),\\left(-0.13,-0.63\\right),\\left(0.01,-0.79\\right),\\left(-0.01,-1.72\\right),\\left(0.31,-2.01\\right),\\left(0.31,-2.68\\right),\\left(0.44,-2.81\\right),\\left(0.80,-2.81\\right),\\left(0.95,-2.65\\right),\\left(0.99,-2.24\\right),\\left(1.96,-1.27\\right),\\left(2.12,-1.28\\right),\\left(2.31,-1.56\\right),\\left(2.73,-1.60\\right),\\left(2.92,-1.85\\right),\\left(3.33,-1.87\\right),\\left(3.45,-1.45\\right),\\left(3.13,-1.12\\right),\\left(3.16,-0.69\\right),\\left(3.67,-0.60\\right),\\left(3.88,-0.32\\right),\\left(4.57,-0.31\\right),\\left(4.81,-0.03\\right)\\right)",
+   "color": "#fcfcfc",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d1",
+   "latex": "\\operatorname{polygon}\\left(\\left(5.50,0.29\\right),\\left(5.53,-0.26\\right),\\left(5.39,-1.19\\right),\\left(4.98,-1.75\\right),\\left(4.59,-1.98\\right),\\left(5.09,-1.79\\right),\\left(5.19,-1.90\\right),\\left(4.90,-2.69\\right),\\left(4.34,-3.62\\right),\\left(4.65,-3.59\\right),\\left(5.25,-3.29\\right),\\left(5.03,-4.18\\right),\\left(4.22,-5.41\\right),\\left(2.69,-7.13\\right),\\left(1.43,-6.51\\right),\\left(2.02,-6.53\\right),\\left(2.34,-6.25\\right),\\left(2.31,-6.03\\right),\\left(1.38,-6.30\\right),\\left(1.31,-6.42\\right),\\left(0.78,-6.23\\right),\\left(-0.39,-5.21\\right),\\left(-1.41,-4.02\\right),\\left(-2.07,-2.69\\right),\\left(-2.10,-1.74\\right),\\left(-2.21,-1.58\\right),\\left(-0.71,-1.23\\right),\\left(-0.77,-1.15\\right),\\left(-1.79,-1.45\\right),\\left(-1.94,-1.34\\right),\\left(-1.55,-0.94\\right),\\left(-0.38,-0.81\\right),\\left(-0.31,-0.53\\right),\\left(-0.11,-0.45\\right),\\left(-0.46,-0.22\\right),\\left(-1.90,-0.38\\right),\\left(-1.66,-0.14\\right),\\left(-1.97,-0.14\\right),\\left(-0.53,0.03\\right),\\left(-0.09,-0.18\\right),\\left(0.54,-0.87\\right),\\left(-0.06,-1.66\\right),\\left(0.02,-1.86\\right),\\left(0.26,-1.69\\right),\\left(0.35,-1.74\\right),\\left(0.41,-2.57\\right),\\left(0.58,-2.61\\right),\\left(0.66,-2.81\\right),\\left(1.18,-1.78\\right),\\left(1.97,-1.14\\right),\\left(3.43,-1.74\\right),\\left(2.87,-0.91\\right),\\left(2.69,-0.26\\right),\\left(2.82,0.09\\right),\\left(3.10,-0.11\\right),\\left(2.99,-0.58\\right),\\left(3.23,-0.26\\right),\\left(3.51,-0.38\\right),\\left(4.41,-0.27\\right),\\left(5.19,0.26\\right),\\left(5.03,-0.13\\right),\\left(5.49,0.27\\right)\\right)",
+   "color": "#fcfcfc",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d2",
+   "latex": "\\operatorname{polygon}\\left(\\left(4.42,-5.42\\right),\\left(4.66,-5.57\\right),\\left(5.17,-5.99\\right),\\left(6.87,-7.55\\right),\\left(7.27,-7.95\\right),\\left(8.03,-8.83\\right),\\left(8.74,-9.83\\right),\\left(8.77,-9.89\\right),\\left(8.77,-9.99\\right),\\left(6.61,-9.99\\right),\\left(6.74,-9.74\\right),\\left(6.85,-9.45\\right),\\left(6.95,-8.97\\right),\\left(6.95,-8.86\\right),\\left(6.90,-8.85\\right),\\left(6.86,-8.90\\right),\\left(6.78,-9.31\\right),\\left(6.70,-9.58\\right),\\left(6.67,-9.61\\right),\\left(6.62,-9.61\\right),\\left(6.53,-9.57\\right),\\left(6.50,-9.34\\right),\\left(6.37,-8.91\\right),\\left(6.17,-8.49\\right),\\left(5.74,-7.79\\right),\\left(4.94,-6.81\\right),\\left(4.37,-6.22\\right),\\left(3.95,-5.87\\right),\\left(3.97,-5.82\\right),\\left(4.25,-5.51\\right),\\left(4.41,-5.43\\right)\\right)",
+   "color": "#fcfcfc",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d3",
+   "latex": "\\operatorname{polygon}\\left(\\left(4.33,2.46\\right),\\left(4.41,2.41\\right),\\left(4.90,1.82\\right),\\left(5.38,1.38\\right),\\left(5.38,1.29\\right),\\left(4.79,1.14\\right),\\left(4.39,0.98\\right),\\left(4.35,0.98\\right),\\left(4.31,1.06\\right),\\left(4.29,1.06\\right),\\left(4.34,1.13\\right),\\left(4.31,1.17\\right),\\left(4.25,1.17\\right),\\left(3.99,1.07\\right),\\left(3.90,1.07\\right),\\left(3.75,1.02\\right),\\left(3.86,1.13\\right),\\left(3.87,1.18\\right),\\left(4.09,1.39\\right),\\left(4.30,1.67\\right),\\left(4.43,1.79\\right),\\left(4.41,1.83\\right),\\left(4.07,1.82\\right),\\left(4.01,1.83\\right),\\left(3.97,1.89\\right),\\left(3.94,1.89\\right),\\left(4.14,2.38\\right),\\left(4.23,2.43\\right),\\left(4.31,2.45\\right)\\right)",
+   "color": "#fcfcfc",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d4",
+   "latex": "\\operatorname{polygon}\\left(\\left(-2.50,-1.55\\right),\\left(-2.05,-1.55\\right),\\left(-2.22,-1.58\\right),\\left(-2.11,-1.74\\right),\\left(-2.10,-2.59\\right),\\left(-2.01,-2.90\\right),\\left(-1.42,-4.02\\right),\\left(-1.15,-4.30\\right),\\left(-0.82,-4.75\\right),\\left(-0.58,-4.94\\right),\\left(-0.39,-5.22\\right),\\left(0.74,-6.22\\right),\\left(1.25,-6.43\\right),\\left(1.37,-6.38\\right),\\left(1.38,-6.31\\right),\\left(1.51,-6.30\\right),\\left(1.38,-6.34\\right),\\left(1.51,-6.49\\right),\\left(1.78,-6.57\\right),\\left(1.94,-6.55\\right),\\left(1.75,-6.57\\right),\\left(1.43,-6.49\\right),\\left(1.49,-6.58\\right),\\left(1.63,-6.61\\right),\\left(1.91,-6.78\\right),\\left(2.37,-6.93\\right),\\left(2.61,-7.10\\right),\\left(2.67,-7.07\\right),\\left(2.67,-7.13\\right),\\left(2.71,-7.13\\right),\\left(2.22,-7.65\\right),\\left(2.11,-7.71\\right),\\left(2.10,-7.63\\right),\\left(1.98,-7.67\\right),\\left(1.54,-7.38\\right),\\left(1.17,-7.29\\right),\\left(0.53,-6.85\\right),\\left(0.02,-6.39\\right),\\left(-0.34,-6.14\\right),\\left(-1.14,-5.33\\right),\\left(-2.10,-3.97\\right),\\left(-2.21,-3.62\\right),\\left(-2.67,-2.62\\right),\\left(-2.73,-1.73\\right),\\left(-2.51,-1.57\\right)\\right)",
+   "color": "#eaeaea",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d5",
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.42,1.23\\right),\\left(-1.33,1.23\\right),\\left(-1.38,1.21\\right),\\left(-1.33,1.18\\right),\\left(-1.14,1.18\\right),\\left(-1.11,1.09\\right),\\left(-1.15,1.05\\right),\\left(-1.14,1.03\\right),\\left(-1.09,1.07\\right),\\left(-1.06,1.05\\right),\\left(-1.15,0.99\\right),\\left(-1.35,0.78\\right),\\left(-1.38,0.73\\right),\\left(-1.35,0.59\\right),\\left(-1.43,0.65\\right),\\left(-1.49,0.58\\right),\\left(-1.67,0.46\\right),\\left(-1.74,0.38\\right),\\left(-1.82,0.09\\right),\\left(-1.85,0.07\\right),\\left(-1.81,0.05\\right),\\left(-1.89,0.01\\right),\\left(-1.77,-0.01\\right),\\left(-1.82,0.01\\right),\\left(-1.83,-0.02\\right),\\left(-2.02,-0.03\\right),\\left(-2.18,-0.10\\right),\\left(-2.14,-0.15\\right),\\left(-1.99,-0.13\\right),\\left(-1.93,-0.13\\right),\\left(-1.97,-0.13\\right),\\left(-1.97,-0.17\\right),\\left(-1.67,-0.14\\right),\\left(-1.83,-0.21\\right),\\left(-1.86,-0.25\\right),\\left(-1.86,-0.34\\right),\\left(-1.94,-0.35\\right),\\left(-1.90,-0.39\\right),\\left(-1.77,-0.39\\right),\\left(-2.25,-0.43\\right),\\left(-2.66,-0.43\\right),\\left(-2.58,-0.38\\right),\\left(-2.63,-0.27\\right),\\left(-2.63,-0.21\\right),\\left(-2.53,0.01\\right),\\left(-2.51,0.09\\right),\\left(-2.54,0.10\\right),\\left(-2.55,0.07\\right),\\left(-2.57,0.11\\right),\\left(-2.50,0.26\\right),\\left(-2.07,0.87\\right),\\left(-1.95,1.10\\right),\\left(-1.83,1.17\\right),\\left(-1.43,1.22\\right)\\right)",
+   "color": "#eaeaea",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d6",
+   "latex": "\\operatorname{polygon}\\left(\\left(-3.46,-1.53\\right),\\left(-2.79,-1.66\\right),\\left(-2.65,-1.65\\right),\\left(-2.59,-1.59\\right),\\left(-2.63,-1.57\\right),\\left(-2.54,-1.59\\right),\\left(-2.74,-1.73\\right),\\left(-2.70,-2.55\\right),\\left(-2.65,-2.73\\right),\\left(-2.41,-3.30\\right),\\left(-2.22,-3.62\\right),\\left(-2.11,-3.97\\right),\\left(-1.05,-5.45\\right),\\left(-0.34,-6.15\\right),\\left(0.81,-7.07\\right),\\left(1.17,-7.30\\right),\\left(1.54,-7.39\\right),\\left(1.98,-7.69\\right),\\left(2.10,-7.65\\right),\\left(2.06,-7.71\\right),\\left(2.10,-7.74\\right),\\left(2.18,-7.69\\right),\\left(1.85,-7.98\\right),\\left(1.58,-8.02\\right),\\left(0.77,-7.77\\right),\\left(0.55,-7.66\\right),\\left(-0.65,-6.81\\right),\\left(-1.45,-6.18\\right),\\left(-2.18,-5.42\\right),\\left(-2.29,-5.29\\right),\\left(-2.25,-5.27\\right),\\left(-2.38,-5.18\\right),\\left(-2.35,-5.15\\right),\\left(-2.43,-5.13\\right),\\left(-2.43,-5.02\\right),\\left(-2.59,-4.75\\right),\\left(-2.57,-4.39\\right),\\left(-2.62,-4.33\\right),\\left(-2.50,-4.35\\right),\\left(-2.47,-4.30\\right),\\left(-2.83,-3.95\\right),\\left(-2.89,-3.87\\right),\\left(-2.87,-3.82\\right),\\left(-2.93,-3.79\\right),\\left(-2.89,-3.75\\right),\\left(-2.37,-3.97\\right),\\left(-2.31,-3.98\\right),\\left(-2.29,-3.94\\right),\\left(-3.13,-3.14\\right),\\left(-3.27,-2.95\\right),\\left(-3.27,-2.83\\right),\\left(-3.34,-2.86\\right),\\left(-3.29,-2.81\\right),\\left(-3.45,-2.26\\right),\\left(-3.35,-1.90\\right),\\left(-3.43,-1.81\\right),\\left(-3.59,-1.78\\right),\\left(-3.62,-1.67\\right),\\left(-3.62,-1.63\\right),\\left(-3.46,-1.58\\right),\\left(-3.46,-1.54\\right)\\right)",
+   "color": "#d4d4d4",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d7",
+   "latex": "\\operatorname{polygon}\\left(\\left(2.33,-2.13\\right),\\left(2.41,-2.14\\right),\\left(2.61,-2.41\\right),\\left(2.71,-2.62\\right),\\left(2.77,-2.85\\right),\\left(2.77,-3.11\\right),\\left(2.74,-3.26\\right),\\left(2.62,-3.51\\right),\\left(2.50,-3.67\\right),\\left(2.37,-3.73\\right),\\left(2.21,-3.65\\right),\\left(1.90,-3.33\\right),\\left(1.78,-3.13\\right),\\left(1.78,-3.03\\right),\\left(1.89,-2.81\\right),\\left(2.31,-2.14\\right)\\right)",
+   "color": "#d4d4d4",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d8",
+   "latex": "\\operatorname{polygon}\\left(\\left(-0.34,-0.46\\right),\\left(-0.33,-0.47\\right),\\left(-0.35,-0.49\\right),\\left(-0.33,-0.50\\right),\\left(-0.37,-0.55\\right),\\left(-0.34,-0.74\\right),\\left(-0.35,-0.77\\right),\\left(-0.47,-0.81\\right),\\left(-0.91,-0.83\\right),\\left(-1.55,-0.91\\right),\\left(-1.50,-0.86\\right),\\left(-1.49,-0.71\\right),\\left(-1.51,-0.69\\right),\\left(-1.50,-0.70\\right),\\left(-1.47,-0.67\\right),\\left(-1.45,-0.63\\right),\\left(-1.46,-0.62\\right),\\left(-0.81,-0.50\\right),\\left(-0.35,-0.47\\right)\\right)",
+   "color": "#d4d4d4",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d9",
+   "latex": "\\operatorname{polygon}\\left(\\left(3.91,-5.87\\right),\\left(4.37,-6.26\\right),\\left(4.91,-6.82\\right),\\left(5.47,-7.49\\right),\\left(5.74,-7.85\\right),\\left(6.18,-8.57\\right),\\left(6.34,-8.93\\right),\\left(6.46,-9.31\\right),\\left(6.50,-9.63\\right),\\left(6.54,-9.71\\right),\\left(6.53,-9.90\\right),\\left(6.55,-9.91\\right),\\left(6.53,-9.98\\right),\\left(5.66,-9.99\\right),\\left(5.69,-9.91\\right),\\left(5.69,-9.63\\right),\\left(5.66,-9.61\\right),\\left(5.65,-9.30\\right),\\left(5.62,-9.21\\right),\\left(5.54,-9.11\\right),\\left(5.50,-8.95\\right),\\left(5.47,-8.93\\right),\\left(5.29,-8.23\\right),\\left(5.18,-8.03\\right),\\left(5.11,-7.99\\right),\\left(5.11,-7.95\\right),\\left(5.05,-7.90\\right),\\left(5.05,-7.86\\right),\\left(4.94,-7.73\\right),\\left(4.94,-7.69\\right),\\left(4.89,-7.61\\right),\\left(4.79,-7.53\\right),\\left(4.73,-7.39\\right),\\left(4.62,-7.31\\right),\\left(4.61,-7.27\\right),\\left(4.51,-7.23\\right),\\left(4.46,-7.17\\right),\\left(4.30,-7.06\\right),\\left(4.09,-7.06\\right),\\left(3.91,-7.11\\right),\\left(3.55,-7.14\\right),\\left(3.54,-7.17\\right),\\left(3.34,-7.17\\right),\\left(3.31,-7.19\\right),\\left(3.23,-7.18\\right),\\left(2.99,-7.21\\right),\\left(2.91,-7.14\\right),\\left(2.89,-7.15\\right),\\left(2.86,-7.09\\right),\\left(2.93,-6.99\\right),\\left(3.05,-6.87\\right),\\left(3.37,-6.45\\right),\\left(3.62,-6.21\\right),\\left(3.90,-5.89\\right)\\right)",
+   "color": "#adadad",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d10",
+   "latex": "\\operatorname{polygon}\\left(\\left(5.67,1.37\\right),\\left(5.82,1.27\\right),\\left(5.87,1.19\\right),\\left(5.91,1.17\\right),\\left(5.94,1.18\\right),\\left(5.95,1.14\\right),\\left(5.99,1.14\\right),\\left(6.02,1.10\\right),\\left(6.02,1.01\\right),\\left(5.93,0.33\\right),\\left(5.73,-0.39\\right),\\left(5.54,-0.91\\right),\\left(5.53,-0.94\\right),\\left(5.53,-0.87\\right),\\left(5.49,-0.91\\right),\\left(5.55,-0.30\\right),\\left(5.55,0.18\\right),\\left(5.54,0.33\\right),\\left(5.51,0.34\\right),\\left(5.65,0.50\\right),\\left(5.70,0.61\\right),\\left(5.69,0.67\\right),\\left(5.66,0.70\\right),\\left(5.63,0.69\\right),\\left(5.46,0.38\\right),\\left(5.43,0.39\\right),\\left(5.29,0.23\\right),\\left(5.27,0.19\\right),\\left(5.30,0.18\\right),\\left(5.23,0.11\\right),\\left(5.27,0.09\\right),\\left(5.19,0.07\\right),\\left(5.05,-0.09\\right),\\left(5.02,-0.09\\right),\\left(5.17,0.18\\right),\\left(5.26,0.29\\right),\\left(5.22,0.31\\right),\\left(5.29,0.37\\right),\\left(5.35,0.34\\right),\\left(5.42,0.41\\right),\\left(5.27,0.41\\right),\\left(5.39,0.54\\right),\\left(5.42,0.61\\right),\\left(5.42,0.54\\right),\\left(5.45,0.51\\right),\\left(5.49,0.54\\right),\\left(5.53,0.77\\right),\\left(5.66,0.99\\right),\\left(5.70,1.11\\right),\\left(5.77,1.18\\right),\\left(5.90,1.11\\right),\\left(5.91,1.13\\right),\\left(5.87,1.18\\right),\\left(5.79,1.19\\right),\\left(5.83,1.21\\right),\\left(5.67,1.35\\right)\\right)",
+   "color": "#adadad",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d11",
+   "latex": "\\operatorname{polygon}\\left(\\left(-3.46,-3.70\\right),\\left(-2.62,-4.27\\right),\\left(-2.57,-4.30\\right),\\left(-2.53,-4.29\\right),\\left(-2.53,-4.26\\right),\\left(-2.59,-4.21\\right),\\left(-2.50,-4.27\\right),\\left(-2.50,-4.34\\right),\\left(-2.57,-4.31\\right),\\left(-2.62,-4.31\\right),\\left(-2.63,-4.34\\right),\\left(-2.58,-4.39\\right),\\left(-2.61,-4.75\\right),\\left(-2.55,-4.89\\right),\\left(-2.45,-5.02\\right),\\left(-2.43,-5.06\\right),\\left(-2.47,-5.06\\right),\\left(-2.43,-5.10\\right),\\left(-2.45,-5.13\\right),\\left(-2.41,-5.17\\right),\\left(-2.37,-5.15\\right),\\left(-2.39,-5.18\\right),\\left(-2.31,-5.27\\right),\\left(-2.26,-5.27\\right),\\left(-2.30,-5.29\\right),\\left(-2.19,-5.42\\right),\\left(-1.89,-5.71\\right),\\left(-1.45,-6.19\\right),\\left(-0.65,-6.82\\right),\\left(0.38,-7.53\\right),\\left(0.54,-7.66\\right),\\left(0.45,-7.62\\right),\\left(0.37,-7.53\\right),\\left(-0.81,-6.73\\right),\\left(-1.46,-6.21\\right),\\left(-2.59,-5.01\\right),\\left(-3.27,-4.02\\right),\\left(-3.30,-3.95\\right),\\left(-3.27,-3.94\\right),\\left(-3.27,-3.89\\right),\\left(-3.46,-3.71\\right)\\right)",
+   "color": "#adadad",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d12",
+   "latex": "\\operatorname{polygon}\\left(\\left(2.27,9.99\\right),\\left(7.15,9.99\\right),\\left(7.26,9.51\\right),\\left(7.13,9.47\\right),\\left(7.38,8.99\\right),\\left(7.53,8.90\\right),\\left(7.67,9.05\\right),\\left(7.54,9.54\\right),\\left(7.67,9.02\\right),\\left(7.74,9.05\\right),\\left(7.74,9.25\\right),\\left(7.85,9.29\\right),\\left(8.11,8.85\\right),\\left(8.03,8.86\\right),\\left(8.11,8.66\\right),\\left(8.02,8.50\\right),\\left(8.02,8.10\\right),\\left(7.90,8.09\\right),\\left(7.89,8.02\\right),\\left(8.06,7.77\\right),\\left(8.07,7.59\\right),\\left(8.14,7.51\\right),\\left(8.17,7.58\\right),\\left(8.23,7.53\\right),\\left(8.47,7.17\\right),\\left(8.37,7.14\\right),\\left(8.23,6.70\\right),\\left(8.47,6.30\\right),\\left(8.62,5.85\\right),\\left(8.63,5.59\\right),\\left(8.51,5.41\\right),\\left(8.58,5.17\\right),\\left(8.22,6.21\\right),\\left(7.55,7.61\\right),\\left(6.82,8.70\\right),\\left(6.71,8.79\\right),\\left(6.67,8.74\\right),\\left(7.34,7.78\\right),\\left(7.90,6.65\\right),\\left(8.46,5.07\\right),\\left(8.61,4.17\\right),\\left(8.57,4.39\\right),\\left(8.14,4.35\\right),\\left(7.49,4.53\\right),\\left(6.75,5.94\\right),\\left(6.34,6.50\\right),\\left(5.57,7.89\\right),\\left(4.54,9.17\\right),\\left(3.65,9.99\\right),\\left(3.61,9.91\\right),\\left(4.30,9.29\\right),\\left(5.26,8.19\\right),\\left(5.27,7.95\\right),\\left(5.47,7.70\\right),\\left(5.59,7.66\\right),\\left(6.29,6.37\\right),\\left(6.82,4.99\\right),\\left(6.61,5.05\\right),\\left(6.39,4.95\\right),\\left(6.09,4.94\\right),\\left(5.89,5.06\\right),\\left(5.35,5.13\\right),\\left(4.82,5.42\\right),\\left(4.26,5.46\\right),\\left(3.65,6.35\\right),\\left(3.05,7.91\\right),\\left(2.17,9.35\\right),\\left(2.17,9.53\\right),\\left(2.38,9.79\\right),\\left(2.29,9.98\\right)\\right)",
+   "color": "#888888",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d13",
+   "latex": "\\operatorname{polygon}\\left(\\left(2.87,-7.05\\right),\\left(2.85,-7.09\\right),\\left(2.86,-7.13\\right),\\left(2.85,-7.10\\right),\\left(2.83,-7.14\\right),\\left(2.87,-7.18\\right),\\left(2.91,-7.15\\right),\\left(2.99,-7.22\\right),\\left(3.54,-7.18\\right),\\left(3.55,-7.15\\right),\\left(3.75,-7.15\\right),\\left(4.09,-7.07\\right),\\left(4.30,-7.07\\right),\\left(4.46,-7.18\\right),\\left(4.51,-7.25\\right),\\left(4.61,-7.29\\right),\\left(4.61,-7.31\\right),\\left(4.71,-7.39\\right),\\left(4.78,-7.53\\right),\\left(4.93,-7.69\\right),\\left(4.93,-7.73\\right),\\left(5.03,-7.86\\right),\\left(5.03,-7.90\\right),\\left(5.10,-7.95\\right),\\left(5.10,-7.99\\right),\\left(5.17,-8.03\\right),\\left(5.27,-8.23\\right),\\left(5.46,-8.93\\right),\\left(5.49,-8.95\\right),\\left(5.53,-9.11\\right),\\left(5.61,-9.21\\right),\\left(5.63,-9.30\\right),\\left(5.65,-9.61\\right),\\left(5.67,-9.63\\right),\\left(5.67,-9.91\\right),\\left(5.65,-9.99\\right),\\left(3.90,-9.99\\right),\\left(3.93,-9.74\\right),\\left(3.90,-9.73\\right),\\left(3.86,-9.53\\right),\\left(3.83,-9.51\\right),\\left(3.77,-9.34\\right),\\left(3.63,-9.19\\right),\\left(3.45,-8.91\\right),\\left(3.38,-8.87\\right),\\left(3.05,-8.51\\right),\\left(2.79,-8.42\\right),\\left(2.70,-8.45\\right),\\left(2.59,-8.43\\right),\\left(2.58,-8.45\\right),\\left(2.61,-8.46\\right),\\left(2.55,-8.47\\right),\\left(2.41,-8.23\\right),\\left(2.35,-8.25\\right),\\left(2.35,-8.34\\right),\\left(2.33,-8.31\\right),\\left(2.23,-8.39\\right),\\left(2.21,-8.39\\right),\\left(2.06,-8.25\\right),\\left(1.98,-8.25\\right),\\left(1.91,-8.14\\right),\\left(1.95,-8.09\\right),\\left(1.93,-8.06\\right),\\left(1.90,-8.07\\right),\\left(1.90,-8.05\\right),\\left(2.47,-7.51\\right),\\left(2.86,-7.06\\right)\\right)",
+   "color": "#888888",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d14",
+   "latex": "\\operatorname{polygon}\\left(\\left(2.14,8.97\\right),\\left(2.33,8.79\\right),\\left(2.38,8.83\\right),\\left(2.47,8.73\\right),\\left(2.94,7.90\\right),\\left(3.33,6.98\\right),\\left(3.71,5.77\\right),\\left(3.69,5.69\\right),\\left(3.65,5.81\\right),\\left(3.57,5.70\\right),\\left(3.41,5.70\\right),\\left(3.33,5.79\\right),\\left(3.33,5.59\\right),\\left(3.18,6.22\\right),\\left(2.91,7.03\\right),\\left(2.69,7.49\\right),\\left(2.66,7.46\\right),\\left(2.61,7.51\\right),\\left(2.53,7.49\\right),\\left(2.59,7.01\\right),\\left(2.50,6.93\\right),\\left(2.50,6.86\\right),\\left(2.62,6.47\\right),\\left(2.78,6.25\\right),\\left(2.83,6.27\\right),\\left(2.83,6.39\\right),\\left(2.89,6.38\\right),\\left(2.83,6.37\\right),\\left(2.86,6.18\\right),\\left(2.94,6.19\\right),\\left(2.95,6.27\\right),\\left(3.06,6.23\\right),\\left(3.26,5.33\\right),\\left(3.19,5.30\\right),\\left(3.19,5.10\\right),\\left(3.13,5.10\\right),\\left(2.95,4.91\\right),\\left(2.82,4.58\\right),\\left(2.90,3.87\\right),\\left(3.01,3.55\\right),\\left(3.33,3.30\\right),\\left(3.34,3.17\\right),\\left(3.38,3.27\\right),\\left(3.38,3.18\\right),\\left(3.41,3.21\\right),\\left(3.35,2.25\\right),\\left(3.21,1.38\\right),\\left(3.14,1.19\\right),\\left(2.99,1.22\\right),\\left(2.99,2.17\\right),\\left(2.91,2.98\\right),\\left(2.83,3.01\\right),\\left(2.82,2.87\\right),\\left(2.70,2.90\\right),\\left(2.65,2.99\\right),\\left(2.35,3.22\\right),\\left(2.27,3.34\\right),\\left(2.17,3.75\\right),\\left(2.02,4.07\\right),\\left(2.15,4.18\\right),\\left(2.14,4.49\\right),\\left(2.26,5.07\\right),\\left(2.29,5.75\\right),\\left(2.05,6.73\\right),\\left(1.63,7.82\\right),\\left(1.62,7.94\\right),\\left(1.55,8.02\\right),\\left(1.55,8.09\\right),\\left(1.77,8.23\\right),\\left(1.87,8.38\\right),\\left(2.02,8.82\\right),\\left(2.14,8.95\\right)\\right)",
+   "color": "#888888",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d15",
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.46,9.99\\right),\\left(0.23,9.99\\right),\\left(0.59,9.42\\right),\\left(1.23,8.21\\right),\\left(1.73,6.71\\right),\\left(1.43,7.57\\right),\\left(1.43,7.50\\right),\\left(1.22,7.47\\right),\\left(0.78,7.23\\right),\\left(0.53,6.90\\right),\\left(0.55,6.70\\right),\\left(0.87,6.11\\right),\\left(1.22,5.94\\right),\\left(1.33,5.79\\right),\\left(1.78,4.67\\right),\\left(1.97,4.55\\right),\\left(2.01,4.26\\right),\\left(2.03,4.75\\right),\\left(1.89,5.99\\right),\\left(2.07,4.21\\right),\\left(2.23,5.07\\right),\\left(2.26,5.74\\right),\\left(2.02,6.71\\right),\\left(1.18,8.79\\right),\\left(0.67,9.65\\right),\\left(0.33,9.99\\right),\\left(1.54,9.99\\right),\\left(2.46,8.77\\right),\\left(2.14,8.98\\right),\\left(2.01,8.82\\right),\\left(1.86,8.38\\right),\\left(1.54,8.02\\right),\\left(2.03,6.73\\right),\\left(2.27,5.75\\right),\\left(2.14,4.18\\right),\\left(2.01,4.07\\right),\\left(2.34,3.22\\right),\\left(2.70,2.89\\right),\\left(2.82,2.86\\right),\\left(2.85,3.01\\right),\\left(2.90,2.98\\right),\\left(2.98,1.22\\right),\\left(3.17,1.22\\right),\\left(2.95,0.81\\right),\\left(2.97,2.06\\right),\\left(2.87,2.91\\right),\\left(2.65,1.61\\right),\\left(2.25,0.37\\right),\\left(1.83,2.05\\right),\\left(1.27,3.49\\right),\\left(0.43,5.25\\right),\\left(0.17,5.70\\right),\\left(-0.30,6.23\\right),\\left(-0.41,6.18\\right),\\left(-0.62,5.43\\right),\\left(-0.77,4.10\\right),\\left(-0.94,4.11\\right),\\left(-1.06,4.74\\right),\\left(-1.10,6.38\\right),\\left(-1.31,5.69\\right),\\left(-1.41,4.77\\right),\\left(-1.58,4.75\\right),\\left(-1.62,7.34\\right),\\left(-2.09,6.10\\right),\\left(-2.53,5.26\\right),\\left(-2.47,5.50\\right),\\left(-2.58,5.74\\right),\\left(-2.78,6.94\\right),\\left(-2.62,7.23\\right),\\left(-2.51,7.78\\right),\\left(-2.27,8.35\\right),\\left(-1.78,9.25\\right),\\left(-1.43,9.58\\right),\\left(-1.33,9.91\\right),\\left(-1.46,9.98\\right)\\right)",
+   "color": "#727272",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d16",
+   "latex": "\\operatorname{polygon}\\left(\\left(6.69,-4.09\\right),\\left(7.23,-4.11\\right),\\left(7.31,-4.14\\right),\\left(7.65,-4.59\\right),\\left(7.82,-4.75\\right),\\left(7.85,-4.69\\right),\\left(7.55,-4.33\\right),\\left(7.47,-4.11\\right),\\left(8.01,-4.14\\right),\\left(8.22,-4.19\\right),\\left(8.33,-4.27\\right),\\left(8.45,-4.46\\right),\\left(8.51,-4.63\\right),\\left(8.99,-5.55\\right),\\left(9.14,-5.91\\right),\\left(9.43,-6.50\\right),\\left(9.70,-7.23\\right),\\left(9.94,-7.82\\right),\\left(9.99,-7.90\\right),\\left(9.99,-9.99\\right),\\left(9.89,-9.98\\right),\\left(9.86,-9.78\\right),\\left(9.67,-9.14\\right),\\left(9.21,-8.09\\right),\\left(9.17,-8.03\\right),\\left(9.11,-8.03\\right),\\left(9.07,-8.22\\right),\\left(9.09,-8.41\\right),\\left(9.05,-8.41\\right),\\left(9.01,-8.25\\right),\\left(8.89,-8.02\\right),\\left(8.65,-7.38\\right),\\left(8.03,-6.22\\right),\\left(7.03,-4.70\\right),\\left(6.87,-4.50\\right),\\left(6.55,-4.18\\right),\\left(6.53,-4.13\\right),\\left(6.54,-4.10\\right),\\left(6.67,-4.10\\right)\\right)",
+   "color": "#727272",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d17",
+   "latex": "\\operatorname{polygon}\\left(\\left(7.63,1.82\\right),\\left(8.17,1.75\\right),\\left(8.78,1.73\\right),\\left(8.77,1.30\\right),\\left(8.74,1.22\\right),\\left(8.74,0.78\\right),\\left(8.63,0.09\\right),\\left(8.49,-0.63\\right),\\left(8.37,-1.11\\right),\\left(8.13,-1.82\\right),\\left(8.13,-1.78\\right),\\left(8.09,-1.78\\right),\\left(8.06,-1.87\\right),\\left(8.09,-1.59\\right),\\left(8.14,-1.61\\right),\\left(8.18,-1.55\\right),\\left(8.15,-1.50\\right),\\left(8.10,-1.54\\right),\\left(8.09,-1.51\\right),\\left(8.11,0.14\\right),\\left(8.07,0.65\\right),\\left(8.03,0.66\\right),\\left(8.01,0.63\\right),\\left(7.99,0.27\\right),\\left(7.89,-0.09\\right),\\left(7.77,-0.26\\right),\\left(7.57,-0.66\\right),\\left(7.41,-1.07\\right),\\left(7.25,-1.71\\right),\\left(7.17,-2.34\\right),\\left(7.15,-3.22\\right),\\left(7.25,-3.73\\right),\\left(7.25,-3.75\\right),\\left(7.22,-3.74\\right),\\left(7.19,-3.77\\right),\\left(7.21,-3.81\\right),\\left(7.06,-3.61\\right),\\left(6.93,-3.34\\right),\\left(6.74,-2.85\\right),\\left(6.69,-2.58\\right),\\left(6.69,-1.91\\right),\\left(6.73,-1.25\\right),\\left(6.94,-0.53\\right),\\left(7.10,0.34\\right),\\left(7.13,0.39\\right),\\left(7.26,0.34\\right),\\left(7.30,0.34\\right),\\left(7.31,0.37\\right),\\left(7.14,0.50\\right),\\left(7.14,0.74\\right),\\left(7.11,0.77\\right),\\left(7.07,0.74\\right),\\left(7.06,0.61\\right),\\left(7.05,0.63\\right),\\left(6.97,0.66\\right),\\left(6.97,0.61\\right),\\left(6.79,0.74\\right),\\left(6.65,0.90\\right),\\left(6.69,1.26\\right),\\left(6.66,1.74\\right),\\left(6.77,1.71\\right),\\left(7.27,1.49\\right),\\left(7.63,1.38\\right),\\left(8.14,1.26\\right),\\left(8.61,1.23\\right),\\left(8.70,1.19\\right),\\left(8.74,1.22\\right),\\left(8.70,1.30\\right),\\left(8.41,1.34\\right),\\left(8.14,1.43\\right),\\left(7.93,1.54\\right),\\left(7.55,1.78\\right),\\left(7.53,1.81\\right),\\left(7.59,1.77\\right),\\left(7.65,1.81\\right)\\right)",
+   "color": "#727272",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d18",
+   "latex": "\\operatorname{polygon}\\left(\\left(-3.42,-3.78\\right),\\left(-3.31,-4.01\\right),\\left(-2.65,-4.98\\right),\\left(-2.03,-5.69\\right),\\left(-2.02,-5.73\\right),\\left(-2.18,-5.77\\right),\\left(-1.93,-6.15\\right),\\left(-1.65,-6.46\\right),\\left(-1.58,-6.63\\right),\\left(-1.41,-6.75\\right),\\left(-1.45,-6.77\\right),\\left(-1.38,-6.78\\right),\\left(-1.34,-6.87\\right),\\left(-1.03,-7.02\\right),\\left(-1.55,-6.79\\right),\\left(-2.42,-6.30\\right),\\left(-2.51,-6.31\\right),\\left(-2.46,-6.38\\right),\\left(-1.47,-6.91\\right),\\left(-0.26,-7.42\\right),\\left(-0.47,-7.35\\right),\\left(-0.51,-7.38\\right),\\left(-0.47,-7.61\\right),\\left(-0.37,-7.71\\right),\\left(0.02,-7.82\\right),\\left(0.63,-8.21\\right),\\left(0.78,-8.25\\right),\\left(0.85,-8.22\\right),\\left(0.90,-8.26\\right),\\left(0.97,-8.13\\right),\\left(0.71,-8.97\\right),\\left(0.63,-9.51\\right),\\left(0.59,-9.51\\right),\\left(0.59,-9.41\\right),\\left(0.57,-9.49\\right),\\left(0.49,-9.42\\right),\\left(0.45,-9.45\\right),\\left(0.33,-9.41\\right),\\left(-0.17,-8.98\\right),\\left(-0.59,-8.83\\right),\\left(-0.81,-8.66\\right),\\left(-1.14,-8.19\\right),\\left(-1.78,-7.65\\right),\\left(-2.06,-7.29\\right),\\left(-2.21,-7.18\\right),\\left(-2.57,-6.62\\right),\\left(-2.87,-6.34\\right),\\left(-2.99,-6.14\\right),\\left(-3.02,-5.89\\right),\\left(-3.13,-5.78\\right),\\left(-3.10,-5.73\\right),\\left(-3.15,-5.63\\right),\\left(-3.10,-5.46\\right),\\left(-2.25,-5.71\\right),\\left(-2.11,-5.71\\right),\\left(-2.10,-5.67\\right),\\left(-2.35,-5.58\\right),\\left(-2.74,-5.19\\right),\\left(-3.13,-4.71\\right),\\left(-3.55,-3.97\\right),\\left(-3.50,-3.82\\right),\\left(-3.39,-3.85\\right),\\left(-3.42,-3.79\\right)\\right)",
+   "color": "#727272",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d19",
+   "latex": "\\operatorname{polygon}\\left(\\left(-2.77,9.99\\right),\\left(-1.47,9.99\\right),\\left(-1.34,9.91\\right),\\left(-1.45,9.58\\right),\\left(-1.85,9.17\\right),\\left(-2.37,8.19\\right),\\left(-2.55,7.69\\right),\\left(-2.63,7.23\\right),\\left(-2.71,7.15\\right),\\left(-2.79,6.94\\right),\\left(-2.71,6.37\\right),\\left(-2.61,6.05\\right),\\left(-2.59,5.74\\right),\\left(-2.49,5.50\\right),\\left(-2.54,5.26\\right),\\left(-2.46,5.29\\right),\\left(-2.39,5.42\\right),\\left(-1.70,7.02\\right),\\left(-2.06,6.09\\right),\\left(-2.74,4.67\\right),\\left(-3.18,4.01\\right),\\left(-4.06,2.89\\right),\\left(-4.01,3.07\\right),\\left(-4.09,3.31\\right),\\left(-4.10,3.54\\right),\\left(-4.15,3.73\\right),\\left(-4.31,3.93\\right),\\left(-4.33,4.06\\right),\\left(-4.22,5.11\\right),\\left(-4.15,6.93\\right),\\left(-4.07,7.13\\right),\\left(-4.07,7.47\\right),\\left(-3.85,8.02\\right),\\left(-3.55,8.49\\right),\\left(-3.45,8.78\\right),\\left(-3.30,9.01\\right),\\left(-3.29,9.46\\right),\\left(-2.78,9.93\\right),\\left(-2.78,9.98\\right)\\right)",
+   "color": "#494949",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d20",
+   "latex": "\\operatorname{polygon}\\left(\\left(-4.21,-4.81\\right),\\left(-3.50,-5.27\\right),\\left(-2.98,-5.49\\right),\\left(-2.67,-5.57\\right),\\left(-3.13,-5.47\\right),\\left(-3.17,-5.63\\right),\\left(-3.11,-5.73\\right),\\left(-3.14,-5.78\\right),\\left(-3.03,-5.89\\right),\\left(-3.01,-6.14\\right),\\left(-2.69,-6.54\\right),\\left(-2.63,-6.55\\right),\\left(-2.22,-7.18\\right),\\left(-2.07,-7.29\\right),\\left(-1.78,-7.66\\right),\\left(-1.15,-8.19\\right),\\left(-0.81,-8.67\\right),\\left(-0.59,-8.85\\right),\\left(-0.17,-8.99\\right),\\left(0.33,-9.42\\right),\\left(0.45,-9.46\\right),\\left(0.49,-9.43\\right),\\left(0.57,-9.50\\right),\\left(0.59,-9.42\\right),\\left(0.59,-9.53\\right),\\left(0.65,-9.51\\right),\\left(0.71,-9.09\\right),\\left(0.63,-9.57\\right),\\left(0.66,-9.99\\right),\\left(-0.86,-9.99\\right),\\left(-2.11,-8.91\\right),\\left(-2.14,-8.94\\right),\\left(-2.30,-8.78\\right),\\left(-2.49,-8.70\\right),\\left(-2.54,-8.63\\right),\\left(-2.58,-8.65\\right),\\left(-2.55,-8.62\\right),\\left(-2.59,-8.59\\right),\\left(-2.49,-8.61\\right),\\left(-2.82,-8.03\\right),\\left(-3.22,-7.74\\right),\\left(-3.46,-7.39\\right),\\left(-3.67,-7.21\\right),\\left(-3.85,-6.95\\right),\\left(-4.07,-6.47\\right),\\left(-4.21,-5.87\\right),\\left(-4.18,-5.39\\right),\\left(-4.07,-5.22\\right),\\left(-4.19,-5.05\\right),\\left(-4.17,-5.02\\right),\\left(-3.37,-5.73\\right),\\left(-3.15,-5.87\\right),\\left(-3.13,-5.83\\right),\\left(-3.85,-5.21\\right),\\left(-3.77,-5.15\\right),\\left(-3.81,-5.11\\right),\\left(-3.94,-5.09\\right),\\left(-4.21,-4.82\\right)\\right)",
+   "color": "#494949",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d21",
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.11,6.30\\right),\\left(-1.09,4.69\\right),\\left(-0.83,3.51\\right),\\left(-0.77,3.51\\right),\\left(-0.63,5.19\\right),\\left(-0.45,5.93\\right),\\left(-0.31,6.17\\right),\\left(-0.37,5.89\\right),\\left(0.18,5.59\\right),\\left(0.57,4.94\\right),\\left(1.23,3.50\\right),\\left(1.82,1.98\\right),\\left(2.21,0.43\\right),\\left(2.19,0.15\\right),\\left(1.98,-0.09\\right),\\left(1.41,-0.34\\right),\\left(0.93,-0.19\\right),\\left(0.71,-0.70\\right),\\left(0.90,0.06\\right),\\left(0.47,0.55\\right),\\left(0.50,0.61\\right),\\left(-0.10,1.49\\right),\\left(-0.53,2.35\\right),\\left(-0.58,2.30\\right),\\left(-0.49,1.89\\right),\\left(0.35,-0.30\\right),\\left(-0.27,1.25\\right),\\left(-0.33,1.21\\right),\\left(-0.41,1.34\\right),\\left(-0.75,1.46\\right),\\left(-0.77,1.25\\right),\\left(-0.69,1.07\\right),\\left(-0.95,1.42\\right),\\left(-1.27,1.41\\right),\\left(-0.85,1.43\\right),\\left(-1.26,2.26\\right),\\left(-1.23,2.31\\right),\\left(-1.17,2.10\\right),\\left(-1.11,2.13\\right),\\left(-1.35,3.34\\right),\\left(-1.35,5.02\\right),\\left(-1.29,5.62\\right),\\left(-1.11,6.29\\right)\\right)",
+   "color": "#292929",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d22",
+   "latex": "\\operatorname{polygon}\\left(\\left(9.93,0.75\\right),\\left(9.86,-0.29\\right),\\left(9.61,-1.22\\right),\\left(8.78,-2.73\\right),\\left(9.06,-2.65\\right),\\left(9.49,-2.23\\right),\\left(9.86,-1.62\\right),\\left(9.98,-1.15\\right),\\left(9.98,-1.05\\right),\\left(9.91,-1.07\\right),\\left(9.82,-1.49\\right),\\left(9.58,-1.97\\right),\\left(8.97,-2.57\\right),\\left(9.65,-1.34\\right),\\left(9.93,-0.33\\right),\\left(9.99,0.25\\right),\\left(9.94,-1.53\\right),\\left(9.99,-4.74\\right),\\left(9.63,-4.61\\right),\\left(9.30,-4.33\\right),\\left(8.83,-4.38\\right),\\left(8.39,-4.17\\right),\\left(8.58,-4.59\\right),\\left(8.53,-4.54\\right),\\left(8.54,-4.63\\right),\\left(8.37,-4.29\\right),\\left(8.23,-4.18\\right),\\left(8.31,-4.18\\right),\\left(8.26,-4.13\\right),\\left(7.43,-4.01\\right),\\left(7.25,-3.23\\right),\\left(7.26,-2.23\\right),\\left(7.43,-1.25\\right),\\left(7.74,-0.49\\right),\\left(7.69,-0.47\\right),\\left(7.87,-0.25\\right),\\left(7.79,-0.26\\right),\\left(7.99,0.11\\right),\\left(8.05,0.58\\right),\\left(8.09,-0.69\\right),\\left(7.99,-2.03\\right),\\left(8.05,-2.07\\right),\\left(7.90,-2.47\\right),\\left(8.23,-1.77\\right),\\left(8.59,-0.45\\right),\\left(8.57,-0.82\\right),\\left(9.07,-0.89\\right),\\left(9.45,-1.05\\right),\\left(9.61,-1.06\\right),\\left(9.66,-0.99\\right),\\left(9.77,-0.58\\right),\\left(9.63,-0.62\\right),\\left(9.47,-0.41\\right),\\left(9.47,-0.29\\right),\\left(9.53,-0.19\\right),\\left(9.87,-0.10\\right),\\left(9.93,0.74\\right)\\right)",
+   "color": "#292929",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d23",
+   "latex": "\\operatorname{polygon}\\left(\\left(3.86,5.35\\right),\\left(3.89,5.31\\right),\\left(3.90,5.15\\right),\\left(3.97,4.89\\right),\\left(4.02,4.38\\right),\\left(4.06,3.45\\right),\\left(4.01,3.14\\right),\\left(3.99,2.74\\right),\\left(3.98,2.67\\right),\\left(3.97,2.70\\right),\\left(4.01,3.37\\right),\\left(3.99,4.14\\right),\\left(3.97,4.63\\right),\\left(3.93,4.94\\right),\\left(3.87,5.14\\right),\\left(3.86,5.34\\right)\\right)",
+   "color": "#050505",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d24",
+   "latex": "\\operatorname{polygon}\\left(\\left(-2.27,3.54\\right),\\left(-2.26,3.47\\right),\\left(-2.30,3.27\\right),\\left(-2.39,2.93\\right),\\left(-2.42,2.73\\right),\\left(-2.50,2.54\\right),\\left(-2.50,2.45\\right),\\left(-2.54,2.43\\right),\\left(-2.54,2.53\\right),\\left(-2.29,3.53\\right)\\right)",
+   "color": "#050505",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "d25",
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.14,3.75\\right),\\left(-1.10,3.54\\right),\\left(-1.09,2.95\\right),\\left(-1.09,2.86\\right),\\left(-1.11,2.85\\right),\\left(-1.15,3.03\\right),\\left(-1.17,3.62\\right),\\left(-1.14,3.74\\right)\\right)",
+   "color": "#050505",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false
+  },
+  {
+   "id": "l1",
+   "latex": "(3.51,-6.26),(3.30,-6.47),(3.14,-6.71),(3.06,-6.77),(3.06,-6.82),(2.95,-6.90),(2.90,-7.01),(2.79,-7.09),(2.77,-7.17),(2.53,-7.38),(2.53,-7.43),(1.99,-7.94),(1.81,-8.05),(1.81,-8.07),(1.59,-8.07),(1.57,-8.05),(1.30,-8.02),(1.22,-8.13),(1.14,-8.10),(1.11,-8.02),(1.01,-7.89),(0.71,-7.81),(0.71,-7.78),(0.66,-7.78),(0.61,-7.73),(0.53,-7.73),(0.53,-7.70),(0.21,-7.59),(0.21,-7.57),(-0.11,-7.46),(-0.25,-7.38),(-0.38,-7.35),(-0.43,-7.30),(-0.57,-7.27),(-0.62,-7.22),(-0.70,-7.22),(-0.70,-7.19),(-0.94,-7.11),(-0.99,-7.06),(-1.07,-7.06),(-1.07,-7.03),(-1.13,-7.03),(-1.13,-7.01),(-1.18,-7.01),(-1.18,-6.98),(-1.23,-6.98),(-1.29,-6.93),(-1.42,-6.90),(-1.42,-6.87),(-1.47,-6.87),(-1.47,-6.85),(-1.53,-6.85),(-1.53,-6.82),(-1.58,-6.82),(-1.58,-6.79),(-1.63,-6.79),(-1.63,-6.77),(-1.69,-6.77),(-1.69,-6.74),(-1.74,-6.74),(-1.74,-6.71),(-1.95,-6.63),(-2.03,-6.55),(-2.14,-6.53),(-2.17,-6.47),(-2.22,-6.47),(-2.22,-6.45),(-2.33,-6.42),(-2.35,-6.37),(-2.46,-6.34)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l2",
+   "latex": "(5.65,1.21),(5.59,1.21),(5.54,1.13),(5.35,1.13),(5.33,1.10),(5.11,1.07),(5.01,1.02),(4.93,1.02),(4.90,0.99),(4.77,0.97),(4.77,0.94),(4.63,0.91),(4.63,0.89),(4.55,0.89),(4.55,0.86),(4.34,0.81),(4.29,0.78),(4.29,0.75),(4.23,0.75),(4.23,0.73),(4.18,0.73),(4.18,0.70),(4.07,0.65),(4.07,0.59),(4.02,0.59),(3.89,0.51),(3.89,0.49),(3.83,0.49),(3.81,0.46),(3.67,0.46),(3.67,0.49),(3.54,0.62),(3.62,0.91),(3.65,0.91),(3.65,1.05),(3.70,1.18),(3.70,1.31),(3.73,1.31),(3.75,1.53),(3.78,1.53),(3.78,1.63),(3.81,1.66),(3.81,1.77),(3.83,1.77),(3.83,1.87),(3.86,1.87),(3.91,2.33),(3.97,2.43),(3.99,2.43),(3.99,2.51),(3.97,2.54),(3.97,2.73),(3.99,2.75),(3.99,3.21),(4.02,3.23),(4.02,3.39),(4.10,3.45),(4.10,3.58),(4.07,3.61),(4.07,4.25),(4.05,4.27),(4.02,4.83)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l3",
+   "latex": "(2.71,7.37),(2.87,7.02),(2.93,6.81),(2.95,6.81),(2.98,6.65),(3.01,6.65),(3.03,6.46),(3.06,6.46),(3.06,6.35),(3.14,6.14),(3.14,6.03),(3.19,5.93),(3.19,5.85),(3.22,5.82),(3.30,5.42),(3.33,5.42),(3.35,5.13),(3.38,5.10),(3.38,5.02),(3.43,4.89),(3.43,4.65),(3.46,4.62),(3.46,4.41),(3.49,4.41),(3.49,4.17),(3.51,4.14),(3.51,3.98),(3.54,3.95),(3.54,3.18),(3.57,3.15),(3.57,3.10),(3.46,3.02),(3.46,2.97),(3.43,2.94),(3.41,2.30),(3.43,2.27),(3.57,2.27),(3.59,2.30),(3.59,2.59),(3.62,2.62),(3.62,2.75),(3.59,2.78),(3.59,3.07)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l4",
+   "latex": "(7.97,7.98),(8.05,7.85),(8.10,7.82),(8.10,7.77),(8.15,7.74),(8.15,7.69),(8.23,7.63),(8.23,7.58),(8.31,7.53),(8.31,7.47),(8.37,7.45),(8.37,7.39),(8.50,7.26),(8.50,7.21),(8.55,7.18),(8.58,7.10),(8.69,6.99),(8.85,6.70),(8.90,6.67),(8.98,6.46),(9.01,6.46),(9.03,6.38),(9.06,6.38),(9.06,6.33),(9.11,6.30),(9.14,6.19),(9.17,6.19),(9.22,6.06),(9.25,6.06),(9.38,5.71),(9.46,5.69),(9.41,6.14),(9.38,6.22),(9.35,6.22),(9.35,6.30),(9.33,6.30),(9.17,6.86),(9.09,6.99),(9.09,7.05),(9.06,7.05),(9.06,7.10),(9.03,7.10),(9.03,7.15),(9.01,7.15),(8.98,7.29),(8.95,7.29),(8.90,7.47),(8.87,7.47),(8.87,7.53),(8.82,7.58),(8.77,7.77),(8.74,7.77),(8.74,7.82),(8.71,7.82),(8.71,7.87),(8.69,7.87),(8.69,7.93),(8.66,7.93),(8.66,7.98),(8.63,7.98),(8.63,8.03),(8.61,8.03),(8.61,8.09),(8.58,8.09),(8.58,8.14),(8.47,8.35),(8.45,8.35),(8.45,8.41),(8.42,8.41),(8.42,8.46),(8.39,8.46),(8.39,8.51),(8.37,8.51),(8.29,8.73),(8.21,8.81),(8.18,8.91),(8.13,8.94),(7.86,9.42),(7.78,9.50),(7.75,9.69),(7.67,9.71),(7.62,9.77),(7.62,9.82),(7.57,9.85),(7.57,9.98),(7.51,9.98),(7.51,9.93),(7.54,9.93)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l5",
+   "latex": "(2.74,-2.02),(2.77,-2.13),(2.79,-2.13),(2.79,-2.18),(2.95,-2.47),(2.98,-2.47),(3.01,-2.55),(3.03,-2.55),(3.17,-2.77),(3.19,-2.77),(3.19,-3.03),(3.14,-3.14),(3.14,-3.22),(3.11,-3.22),(3.09,-3.35),(2.98,-3.57),(2.95,-3.57),(2.95,-3.62),(2.90,-3.65),(2.90,-3.70)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l6",
+   "latex": "(6.74,8.73),(6.90,8.49),(6.93,8.49),(6.98,8.38),(7.03,8.35),(7.06,8.27),(7.09,8.27),(7.11,8.19),(7.14,8.19),(7.17,8.11),(7.19,8.11),(7.25,7.98),(7.27,7.98),(7.27,7.93),(7.35,7.87),(7.35,7.82),(7.38,7.82),(7.38,7.77),(7.41,7.77),(7.43,7.66),(7.49,7.63),(7.49,7.58),(7.51,7.58),(7.51,7.53),(7.54,7.53),(7.54,7.47),(7.57,7.47),(7.57,7.42),(7.65,7.29),(7.65,7.23),(7.67,7.23),(7.67,7.18),(7.70,7.18),(7.70,7.13),(7.73,7.13),(7.73,7.07),(7.75,7.07),(7.75,7.02),(7.78,7.02),(7.78,6.97),(7.81,6.97),(7.81,6.91),(7.83,6.91),(7.83,6.86),(7.86,6.86),(7.86,6.81),(7.89,6.81),(7.89,6.75),(7.91,6.75),(7.94,6.62),(7.97,6.62),(7.97,6.57),(7.99,6.57),(8.07,6.30),(8.10,6.30),(8.10,6.25),(8.13,6.25),(8.21,5.98),(8.23,5.98),(8.23,5.90),(8.26,5.90),(8.26,5.85),(8.37,5.58),(8.42,5.31),(8.45,5.31),(8.45,5.26),(8.47,5.23),(8.47,5.15),(8.50,5.13),(8.53,4.94),(8.55,4.91),(8.55,4.81),(8.61,4.67),(8.63,4.43),(8.66,4.41),(8.69,4.27),(8.71,4.27),(8.71,4.22),(8.74,4.22),(8.71,4.19),(8.74,3.93),(8.77,3.87),(8.85,3.82),(8.90,3.82),(8.90,3.87),(8.87,3.87),(8.87,3.90),(8.93,3.93),(8.87,4.06),(8.82,4.11),(8.82,4.17),(8.77,4.19)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l7",
+   "latex": "(-2.09,-0.10),(-1.79,-0.07),(-1.77,-0.05),(-1.47,-0.02),(-1.45,0.01),(-1.29,0.01),(-1.26,0.03),(-1.10,0.03),(-1.07,0.06),(-0.78,0.06),(-0.75,0.09),(-0.41,0.09),(-0.41,0.11),(-0.25,0.11),(-0.25,0.14),(-0.22,0.14),(-0.22,0.17),(-0.11,0.25),(-0.11,0.33),(-0.22,0.51),(-0.22,0.57),(-0.25,0.57),(-0.27,0.73),(-0.30,0.73),(-0.33,0.78),(-0.33,0.89),(-0.25,0.94),(-0.25,1.07),(-0.27,1.10),(-0.27,1.18),(-0.30,1.18),(-0.30,1.23),(-0.25,1.23),(-0.27,1.42)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l8",
+   "latex": "(1.62,9.95),(1.65,9.90),(1.73,9.85),(1.75,9.77),(1.86,9.69),(1.86,9.63),(1.94,9.58),(1.94,9.53),(2.02,9.47),(2.05,9.39),(2.13,9.34),(2.15,9.26),(2.21,9.23),(2.21,9.18),(2.26,9.15),(2.26,9.10),(2.31,9.07),(2.31,9.02),(2.37,8.99),(2.37,8.94),(2.42,8.91),(2.42,8.86),(2.47,8.83),(2.47,8.78),(2.50,8.78),(2.50,8.75),(2.55,8.73),(2.55,8.67),(2.61,8.65),(2.63,8.54),(2.66,8.54),(2.71,8.41),(2.74,8.41),(2.74,8.35),(2.77,8.35),(2.79,8.27),(2.82,8.27),(2.82,8.22),(2.85,8.22),(2.87,8.11),(2.90,8.11),(2.90,8.06),(3.03,7.82),(3.03,7.77),(3.06,7.77),(3.06,7.71),(3.09,7.71),(3.09,7.63),(3.11,7.63),(3.11,7.58),(3.14,7.58),(3.14,7.53),(3.17,7.53),(3.17,7.47),(3.19,7.47),(3.19,7.42),(3.22,7.42),(3.30,7.13),(3.33,7.13),(3.33,7.05),(3.35,7.05),(3.35,6.99),(3.38,6.99),(3.38,6.91),(3.41,6.89),(3.41,6.83),(3.43,6.83),(3.46,6.67),(3.49,6.67),(3.49,6.59),(3.51,6.59),(3.54,6.46),(3.57,6.46),(3.57,6.38),(3.59,6.38),(3.59,6.33),(3.73,6.14),(3.73,6.09),(3.75,6.09),(3.75,6.01),(3.78,6.01),(3.83,5.82),(3.91,5.69),(3.91,5.61),(3.94,5.61),(3.97,5.47),(3.99,5.47),(3.99,5.39),(4.05,5.31),(4.05,5.23),(4.07,5.23),(4.07,5.18),(4.10,5.18),(4.02,5.13),(4.02,4.86),(4.07,4.86),(4.07,4.89),(4.13,4.86),(4.07,4.83)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l9",
+   "latex": "(3.70,9.90),(3.91,9.71),(3.94,9.71),(3.94,9.69),(3.97,9.69),(4.34,9.31),(4.34,9.29),(4.37,9.29),(4.37,9.26),(4.39,9.26),(4.39,9.23),(4.42,9.23),(4.42,9.21),(4.53,9.13),(4.61,8.99),(4.63,8.99),(4.63,8.97),(4.66,8.97),(4.66,8.94),(4.77,8.86),(4.93,8.65),(5.01,8.59),(5.03,8.51),(5.11,8.46),(5.49,7.90),(5.51,7.90),(5.59,7.71),(5.62,7.71),(5.62,7.66),(5.65,7.66),(5.65,7.61),(5.67,7.61),(5.67,7.55),(5.70,7.55),(5.73,7.47),(5.75,7.47),(5.94,7.10),(5.99,7.05),(5.99,6.99),(6.02,6.99),(6.07,6.86),(6.10,6.86),(6.10,6.81),(6.13,6.81),(6.13,6.75),(6.15,6.75),(6.18,6.65),(6.21,6.65),(6.37,6.33),(6.39,6.33),(6.50,6.17),(6.55,6.03),(6.58,6.03),(6.63,5.85),(6.66,5.85),(6.66,5.79),(6.69,5.79),(6.69,5.74),(6.71,5.74),(6.77,5.63),(6.77,5.58),(6.79,5.58),(6.87,5.31),(6.90,5.31),(6.90,5.26),(6.98,5.13),(6.98,5.07),(7.01,5.07),(7.06,4.86),(7.17,4.65),(7.17,4.57),(7.22,4.49),(7.22,4.43),(7.25,4.43),(7.27,4.25),(7.35,4.09),(7.35,4.03),(7.33,4.03),(7.25,3.93),(7.25,3.87),(7.27,3.85),(7.27,3.71),(7.30,3.66),(7.54,3.63),(7.54,3.85),(7.51,3.87),(7.51,3.95),(7.43,3.98),(7.38,4.03)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l10",
+   "latex": "(-0.17,-0.45),(-0.22,-0.45),(-0.25,-0.42),(-0.38,-0.42),(-0.41,-0.39),(-0.51,-0.39),(-0.51,-0.37),(-0.99,-0.39),(-0.99,-0.42),(-1.13,-0.42),(-1.15,-0.45),(-1.29,-0.45),(-1.31,-0.47),(-1.45,-0.47),(-1.47,-0.50),(-1.79,-0.50),(-1.82,-0.53),(-2.14,-0.55),(-2.17,-0.61),(-2.25,-0.66),(-2.25,-0.69),(-2.43,-0.69),(-2.54,-0.63),(-3.18,-0.63),(-3.23,-0.58),(-3.34,-0.58),(-3.37,-0.55)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l11",
+   "latex": "(-2.01,-0.87),(-1.87,-0.90),(-1.87,-0.93),(-1.63,-0.93),(-1.63,-0.95),(-1.71,-1.11),(-1.85,-1.25),(-2.09,-1.35),(-2.19,-1.35),(-2.22,-1.38),(-2.59,-1.38),(-2.89,-1.27),(-2.94,-1.22),(-3.02,-1.19),(-3.05,-1.14)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l12",
+   "latex": "(-2.81,1.39),(-2.83,1.37),(-2.83,1.31),(-2.86,1.31),(-2.89,1.13),(-2.91,1.13),(-2.91,1.07),(-2.94,1.02),(-2.97,1.02),(-2.97,0.97),(-3.21,0.97),(-3.21,0.94),(-3.31,0.89),(-3.31,0.86),(-3.34,0.86),(-3.34,0.83),(-3.45,0.75),(-3.55,0.59),(-3.58,0.59),(-3.66,0.46),(-3.71,0.43),(-3.79,0.30),(-3.85,0.27),(-3.98,0.09),(-4.01,0.09),(-4.17,-0.13),(-4.19,-0.13),(-4.27,-0.26),(-4.33,-0.29),(-4.35,-0.39),(-4.38,-0.39),(-4.38,-0.55),(-4.35,-0.55),(-4.35,-0.61),(-4.25,-0.69),(-4.09,-0.69),(-4.03,-0.71),(-4.01,-0.66),(-3.87,-0.66),(-3.87,-0.63),(-3.71,-0.63),(-3.69,-0.61),(-3.53,-0.63),(-3.53,-0.61),(-3.45,-0.58),(-3.45,-0.55),(-3.39,-0.55),(-3.34,-0.26),(-3.26,-0.15),(-3.26,-0.10),(-3.23,-0.10),(-3.21,0.01),(-3.18,0.06),(-3.15,0.06),(-3.15,0.11),(-3.13,0.11),(-3.13,0.17),(-3.05,0.27),(-3.05,0.33),(-3.02,0.33),(-2.94,0.59),(-2.83,0.62),(-2.83,0.65),(-2.73,0.73),(-2.73,0.78),(-2.70,0.83),(-2.67,0.83),(-2.67,0.89),(-2.65,0.89),(-2.57,1.05),(-2.54,1.05),(-2.54,1.10),(-2.46,1.15),(-2.46,1.21),(-2.41,1.31),(-2.41,1.42),(-2.35,1.50),(-2.33,1.63),(-2.30,1.63),(-2.30,1.71),(-2.27,1.74),(-2.25,1.87),(-2.22,1.87),(-2.22,1.93),(-2.17,2.03),(-2.17,2.11),(-2.14,2.11),(-2.14,2.17),(-2.11,2.17),(-2.06,2.38),(-2.01,2.46),(-1.98,2.83),(-1.95,2.86)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l13",
+   "latex": "(2.95,0.35),(2.98,0.38),(3.25,0.35),(3.25,0.41),(3.35,0.49),(3.43,0.67),(3.43,0.86),(3.35,0.86),(3.33,0.83),(3.27,0.83),(3.27,0.81),(3.19,0.81),(3.06,0.75),(3.06,0.89),(3.09,0.89),(3.09,0.97),(3.11,0.97),(3.14,1.10),(3.19,1.18),(3.19,1.23),(3.27,1.42),(3.27,1.61),(3.30,1.61),(3.30,1.74),(3.33,1.74),(3.35,2.03),(3.43,2.25)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l14",
+   "latex": "(5.22,-5.09),(5.25,-5.14),(5.30,-5.17),(5.35,-5.27),(5.41,-5.30),(5.46,-5.43),(5.51,-5.46),(5.54,-5.57),(5.57,-5.57),(5.57,-5.59),(5.62,-5.62),(5.62,-5.67),(5.70,-5.73),(5.73,-5.83),(5.75,-5.83),(5.86,-6.05),(5.89,-6.05),(5.97,-6.21),(5.99,-6.21),(5.99,-6.42),(5.83,-6.39),(5.78,-6.31),(5.62,-6.21),(5.54,-6.10),(5.51,-6.10),(5.19,-5.78),(5.17,-5.78),(5.17,-5.75),(5.11,-5.73),(5.06,-5.65),(4.85,-5.51),(4.82,-5.46),(4.79,-5.46),(4.79,-5.43),(4.77,-5.43),(4.77,-5.41),(4.74,-5.41),(4.74,-5.38),(4.63,-5.30),(4.63,-5.25),(4.66,-5.22),(4.66,-5.09),(4.82,-4.87),(4.90,-4.87),(4.93,-4.66),(4.98,-4.55),(5.01,-4.55),(5.06,-4.45),(5.09,-4.45),(5.09,-4.39),(5.14,-4.37),(5.14,-4.31),(5.17,-4.31),(5.19,-4.18),(5.22,-4.18),(5.22,-4.13),(5.25,-4.13),(5.25,-4.07),(5.27,-4.02),(5.30,-4.02),(5.30,-3.94),(5.33,-3.94),(5.38,-3.83),(5.38,-3.78),(5.41,-3.78),(5.43,-3.62),(5.46,-3.59),(5.46,-3.54),(5.49,-3.54),(5.49,-3.43),(5.54,-3.41),(5.54,-3.38)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l15",
+   "latex": "(9.97,-1.06),(9.94,-1.09),(9.91,-1.35),(9.86,-1.43),(9.83,-1.59),(9.59,-2.05),(9.57,-2.05),(9.51,-2.15),(9.49,-2.15),(9.49,-2.18),(9.09,-2.58),(8.95,-2.61),(8.98,-2.47),(9.01,-2.47),(9.14,-2.21),(9.17,-2.21),(9.19,-2.13),(9.22,-2.13),(9.22,-2.07),(9.25,-2.07),(9.27,-1.99),(9.30,-1.99),(9.30,-1.94),(9.33,-1.94),(9.33,-1.89),(9.35,-1.89),(9.35,-1.83),(9.38,-1.83),(9.38,-1.78),(9.41,-1.78),(9.41,-1.73),(9.43,-1.73),(9.43,-1.67),(9.46,-1.67),(9.46,-1.62),(9.49,-1.62),(9.49,-1.57),(9.51,-1.57),(9.54,-1.46),(9.57,-1.46),(9.57,-1.41),(9.65,-1.25),(9.67,-1.06),(9.75,-0.87),(9.78,-0.69),(9.83,-0.58),(9.83,-0.50),(9.86,-0.47),(9.86,-0.39),(9.91,-0.26),(9.91,-0.07),(9.94,-0.05),(9.94,0.09),(9.97,0.11),(9.97,0.73),(9.94,0.75),(9.91,1.15),(9.89,1.15),(9.86,1.37),(9.81,1.47),(9.81,1.55),(9.78,1.58),(9.78,1.66),(9.75,1.69),(9.73,1.82),(9.67,1.85),(9.67,2.03),(9.65,2.06),(9.65,2.14),(9.62,2.17),(9.33,3.10),(9.22,3.29),(9.22,3.34),(9.06,3.66),(9.06,3.71),(9.03,3.71),(9.03,3.74),(8.93,3.82)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l16",
+   "latex": "(3.62,-6.15),(3.73,-6.05),(3.73,-6.02),(3.75,-6.02),(3.75,-5.99),(3.78,-5.99),(3.78,-5.97),(3.89,-5.89),(3.91,-5.81),(3.94,-5.81),(3.94,-5.78),(4.05,-5.70),(4.13,-5.57),(4.15,-5.57),(4.15,-5.54),(4.18,-5.54),(4.18,-5.51),(4.21,-5.51),(4.29,-5.41),(4.39,-5.35),(4.39,-5.27),(4.50,-5.19),(4.50,-5.14),(4.55,-5.11),(4.55,-5.09),(4.61,-5.09),(4.61,-5.11),(4.63,-5.11),(4.58,-5.14)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l17",
+   "latex": "(4.50,0.35),(4.50,0.25),(4.47,0.25),(4.45,0.14),(4.31,0.01),(4.31,-0.02),(4.26,-0.07),(4.10,-0.15),(4.05,-0.15),(4.05,-0.18),(3.94,-0.18),(3.94,-0.21),(3.57,-0.18),(3.57,-0.15),(3.46,-0.13),(3.38,-0.02)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l18",
+   "latex": "(-2.35,-3.91),(-2.41,-3.91),(-2.41,-3.89),(-2.62,-3.78),(-2.70,-3.73),(-2.70,-3.70),(-2.75,-3.70),(-2.75,-3.67),(-2.89,-3.62),(-2.91,-3.57),(-2.99,-3.54),(-3.02,-3.49),(-3.10,-3.46),(-3.13,-3.41),(-3.26,-3.33),(-3.31,-3.25),(-3.42,-3.19),(-3.42,-3.17),(-3.45,-3.17),(-3.45,-3.14),(-3.47,-3.14),(-3.47,-3.11),(-3.58,-3.03),(-3.63,-2.85),(-3.66,-2.85),(-3.66,-2.79),(-3.71,-2.69),(-3.74,-2.69),(-3.74,-2.63),(-3.77,-2.58),(-3.79,-2.58),(-3.82,-2.47),(-3.85,-2.47),(-3.85,-2.39),(-3.87,-2.39),(-3.87,-2.31),(-3.90,-2.31),(-3.93,-2.15),(-3.98,-2.10),(-4.03,-1.91),(-4.09,-1.83),(-4.09,-1.78),(-4.11,-1.78),(-4.14,-1.49),(-4.17,-1.49),(-4.17,-1.43),(-4.19,-1.43),(-4.22,-1.27),(-4.25,-1.27),(-4.25,-1.14),(-4.27,-1.11),(-4.27,-0.82),(-4.30,-0.77),(-4.27,-0.71),(-4.25,-0.71)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l19",
+   "latex": "(2.18,0.41),(2.13,0.43),(2.07,0.62),(2.05,0.62),(2.05,0.73),(1.99,0.81),(1.94,1.07),(1.91,1.07),(1.91,1.21),(1.89,1.23),(1.89,1.34),(1.86,1.34),(1.83,1.61),(1.81,1.61),(1.78,1.79),(1.75,1.79),(1.73,1.95),(1.70,1.98),(1.65,2.19),(1.62,2.19),(1.62,2.27),(1.59,2.27),(1.54,2.49),(1.51,2.49),(1.51,2.54),(1.49,2.54),(1.49,2.62),(1.46,2.65),(1.46,2.70),(1.43,2.70),(1.43,2.78),(1.41,2.78),(1.41,2.83),(1.38,2.83),(1.38,2.89),(1.35,2.91),(1.35,2.97),(1.33,2.97),(1.33,3.02),(1.30,3.02),(1.27,3.15),(1.25,3.15),(1.25,3.21),(1.22,3.21),(1.22,3.26),(1.19,3.26),(1.19,3.34),(1.17,3.34),(1.14,3.47),(1.11,3.47),(1.11,3.53),(1.09,3.53),(1.09,3.58),(1.06,3.58),(1.06,3.63),(0.98,3.77),(0.98,3.82),(0.95,3.82),(0.95,3.87),(0.93,3.87),(0.93,3.93),(0.90,3.93),(0.87,4.06),(0.85,4.06),(0.85,4.11),(0.69,4.41),(0.69,4.46),(0.66,4.46),(0.66,4.51),(0.63,4.51),(0.61,4.65),(0.58,4.65),(0.58,4.70),(0.55,4.70),(0.55,4.75),(0.53,4.75),(0.53,4.81),(0.50,4.81),(0.47,4.91),(0.42,4.97),(0.37,5.10),(0.23,5.29),(0.23,5.34),(0.21,5.34),(0.15,5.47),(0.10,5.55),(0.07,5.55),(0.05,5.63),(-0.03,5.74),(-0.25,5.85)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l20",
+   "latex": "(-1.02,2.06),(-1.02,1.95),(-0.99,1.95),(-0.97,1.90),(-0.94,1.74),(-0.86,1.61),(-0.86,1.50),(-0.89,1.50),(-0.91,1.45),(-1.26,1.42),(-1.29,1.39),(-1.47,1.37),(-1.47,1.34),(-1.63,1.34),(-1.66,1.29),(-1.71,1.26),(-1.87,1.26),(-2.01,1.21),(-2.11,1.21),(-2.14,1.18),(-2.25,1.18),(-2.25,1.15),(-2.38,1.15),(-2.43,1.13)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l21",
+   "latex": "(0.66,-2.71),(0.66,-2.66),(0.63,-2.63),(0.66,-2.50),(0.69,-2.50),(0.77,-2.37),(0.79,-2.37),(0.90,-2.13),(0.93,-2.13),(1.01,-1.94),(1.11,-1.81),(1.17,-1.70),(1.17,-1.54),(1.19,-1.54),(1.19,-1.51),(1.22,-1.51),(1.22,-1.49),(1.35,-1.35),(1.38,-1.35),(1.41,-1.30),(1.59,-1.19),(1.59,-1.17),(1.65,-1.17),(1.70,-1.09),(1.75,-1.09),(1.83,-0.95),(1.86,-0.95),(1.86,-0.93),(2.02,-0.79),(2.15,-0.79),(2.29,-0.90),(2.50,-0.95),(2.50,-1.11),(2.55,-1.11),(2.53,-1.17),(2.50,-1.17),(2.50,-1.14)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l22",
+   "latex": "(-2.19,2.83),(-2.09,2.89),(-1.95,2.89),(-1.95,2.91),(-1.93,2.91),(-1.85,3.21),(-1.82,3.21),(-1.82,3.29),(-1.74,3.45),(-1.74,3.55),(-1.71,3.55),(-1.71,3.58),(-1.66,3.58),(-1.66,3.85),(-1.63,3.87),(-1.63,4.01),(-1.61,4.03),(-1.61,4.59),(-1.63,4.62),(-1.63,4.86),(-1.66,4.89),(-1.66,5.87),(-1.74,5.93),(-1.74,6.03),(-1.77,6.06)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l23",
+   "latex": "(0.07,-1.59),(0.21,-1.51),(0.21,-1.49),(0.23,-1.49),(0.23,-1.46),(0.26,-1.46),(0.26,-1.43),(0.29,-1.43),(0.29,-1.41),(0.31,-1.41),(0.53,-1.19),(0.53,-1.17),(0.63,-1.11),(0.69,-1.01),(0.71,-0.85),(0.63,-0.79),(0.58,-0.79),(0.55,-0.74),(0.45,-0.66),(0.42,-0.58),(0.39,-0.58),(0.34,-0.50),(0.31,-0.39),(0.29,-0.39),(0.18,-0.18),(0.13,-0.13),(0.07,0.01),(0.05,0.01),(-0.01,0.11),(-0.06,0.11),(-0.06,0.25),(-0.09,0.25)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l24",
+   "latex": "(-4.73,-4.21),(-4.57,-4.31),(-4.46,-4.47),(-4.43,-4.47),(-4.41,-4.55),(-4.38,-4.55),(-4.38,-4.61),(-4.27,-4.63),(-4.17,-4.71),(-4.09,-4.82),(-3.93,-4.90),(-3.87,-4.98),(-3.82,-4.98),(-3.71,-5.03),(-3.71,-5.06),(-3.61,-5.09),(-3.61,-5.11),(-3.55,-5.11),(-3.53,-5.17),(-3.47,-5.17),(-3.39,-5.22),(-3.29,-5.22),(-3.29,-5.17),(-3.31,-5.17),(-3.29,-5.11),(-3.26,-5.11),(-3.26,-5.19),(-3.10,-5.19),(-3.10,-5.09),(-3.13,-5.06),(-3.15,-4.90),(-3.18,-4.85),(-3.23,-4.82),(-3.23,-4.77),(-3.26,-4.77),(-3.29,-4.69),(-3.31,-4.69),(-3.37,-4.55),(-3.39,-4.55),(-3.45,-4.45),(-3.47,-4.45),(-3.47,-4.39),(-3.50,-4.39),(-3.50,-4.34),(-3.53,-4.34),(-3.61,-4.15),(-3.66,-4.10),(-3.69,-3.99),(-3.71,-3.99),(-3.77,-3.86),(-3.82,-3.81),(-3.87,-3.70),(-3.87,-3.65),(-3.90,-3.65),(-3.93,-3.59),(-3.95,-3.46),(-3.98,-3.46),(-4.01,-3.41),(-4.01,-3.35),(-4.09,-3.17),(-4.09,-3.03),(-4.11,-3.01),(-4.11,-2.90),(-4.09,-2.87),(-4.01,-2.87),(-4.01,-2.90),(-3.98,-2.90),(-3.98,-2.93),(-3.95,-2.93),(-3.95,-2.95),(-3.93,-2.95),(-3.93,-2.98),(-3.90,-2.98),(-3.90,-3.01),(-3.79,-3.09),(-3.63,-3.09),(-3.61,-3.03)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l25",
+   "latex": "(3.33,-1.67),(3.22,-1.62),(3.22,-1.59),(3.17,-1.57),(3.17,-1.49),(3.06,-1.38),(3.03,-1.38),(3.03,-1.35),(3.01,-1.35),(3.01,-1.27),(2.93,-1.17),(2.85,-0.98),(2.79,-0.95),(2.79,-0.87),(2.71,-0.82),(2.61,-0.82),(2.61,-0.71),(2.58,-0.69),(2.58,-0.47),(2.53,-0.37),(2.53,-0.10),(2.55,-0.07),(2.55,0.01),(2.58,0.01),(2.58,0.09),(2.69,0.30),(2.69,0.41),(2.71,0.43),(2.71,0.67)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l26",
+   "latex": "(0.29,9.95),(0.31,9.90),(0.34,9.90),(0.34,9.87),(0.42,9.82),(0.47,9.74),(0.50,9.74),(0.53,9.66),(0.61,9.55),(0.63,9.55),(0.69,9.42),(0.71,9.42),(0.71,9.37),(0.74,9.37),(0.77,9.29),(0.79,9.29),(0.79,9.23),(0.82,9.23),(0.87,9.10),(0.90,9.10),(0.90,9.05),(0.93,9.05),(0.98,8.91),(1.03,8.86),(1.06,8.78),(1.09,8.78),(1.09,8.73),(1.11,8.73),(1.11,8.67),(1.35,8.19),(1.43,7.93),(1.46,7.93),(1.46,7.87),(1.49,7.87),(1.49,7.79),(1.51,7.79),(1.51,7.74),(1.54,7.74),(1.54,7.66),(1.57,7.66),(1.59,7.53),(1.65,7.45),(1.67,7.31),(1.70,7.31),(1.70,7.26),(1.78,7.07),(1.78,6.97),(1.83,6.86),(1.83,6.75),(1.86,6.75),(1.86,6.70),(1.91,6.59),(1.91,6.51),(1.94,6.49),(1.94,6.41),(1.97,6.38),(1.97,6.27),(1.99,6.25),(1.99,6.14),(2.02,6.11),(2.02,6.01),(2.05,5.98),(2.05,5.85),(2.07,5.85),(2.07,5.77),(2.10,5.74),(2.10,5.42),(2.13,5.39),(2.13,5.21),(2.10,5.18),(2.10,5.10),(2.13,5.07),(2.13,5.02),(2.10,4.99),(2.10,4.35),(2.07,4.33),(2.07,4.22)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l27",
+   "latex": "(4.77,-1.94),(4.90,-1.89),(4.90,-1.86),(4.98,-1.83),(5.01,-1.78),(5.17,-1.67),(5.17,-1.65),(5.19,-1.65),(5.19,-1.62),(5.30,-1.54),(5.30,-1.43),(5.41,-1.35),(5.41,-1.30),(5.46,-1.27),(5.46,-1.25),(5.51,-1.25),(5.57,-1.14),(5.62,-1.14),(5.62,-1.11)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l28",
+   "latex": "(-1.21,3.15),(-1.21,2.97),(-1.18,2.94),(-1.18,2.83),(-1.15,2.81),(-1.15,2.70),(-1.13,2.67),(-1.10,2.46),(-1.07,2.43),(-1.07,2.30),(-1.05,2.27),(-1.05,2.06),(-1.13,2.06),(-1.21,2.11),(-1.21,2.19),(-1.23,2.22),(-1.26,2.35),(-1.29,2.35),(-1.31,2.57),(-1.34,2.57),(-1.34,2.65),(-1.42,2.86),(-1.50,3.42),(-1.53,3.47),(-1.63,3.55)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l29",
+   "latex": "(-1.10,6.30),(-1.10,6.22),(-1.13,6.22),(-1.13,6.14),(-1.15,6.11),(-1.18,5.53),(-1.21,5.50),(-1.21,4.99),(-1.23,4.97),(-1.23,4.62),(-1.21,4.59),(-1.23,4.41),(-1.18,4.27),(-1.18,3.98),(-1.15,3.95),(-1.15,3.90),(-1.13,3.90),(-1.15,3.87),(-1.21,3.87),(-1.21,3.85),(-1.29,3.79),(-1.29,3.34),(-1.26,3.31),(-1.26,3.21),(-1.23,3.18),(-1.18,3.18),(-1.13,3.26),(-1.13,3.66),(-1.15,3.69),(-1.15,3.85)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l30",
+   "latex": "(7.06,-3.83),(7.09,-3.81),(7.09,-3.73),(7.03,-3.70),(7.03,-3.65),(7.01,-3.65),(6.98,-3.54),(6.95,-3.54),(6.90,-3.41),(6.87,-3.41),(6.87,-3.35),(6.82,-3.33),(6.82,-3.22),(6.79,-3.22),(6.77,-3.14),(6.66,-3.11),(6.66,-2.95),(6.63,-2.93),(6.63,-2.85),(6.58,-2.71),(6.58,-2.47),(6.55,-2.45),(6.55,-2.31),(6.50,-2.21),(6.50,-2.07),(6.55,-1.94),(6.55,-1.81),(6.61,-1.73),(6.61,-1.57),(6.66,-1.49),(6.66,-1.35),(6.69,-1.33),(6.71,-1.09),(6.85,-0.74),(6.85,-0.66),(6.87,-0.63),(6.87,-0.55),(6.93,-0.42),(6.98,-0.05),(7.03,0.09),(7.03,0.25),(7.06,0.27),(7.09,0.41)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l31",
+   "latex": "(4.42,-3.62),(4.55,-3.54),(4.61,-3.54),(4.61,-3.51),(4.66,-3.51),(4.66,-3.49),(4.79,-3.41),(4.79,-3.38),(4.87,-3.35),(5.01,-3.22),(5.03,-3.22),(5.09,-3.14),(5.14,-3.14),(5.14,-3.11),(5.22,-3.06),(5.30,-2.66),(5.33,-2.66),(5.33,-2.61),(5.35,-2.61),(5.46,-2.42),(5.46,-2.37),(5.67,-1.94),(5.67,-1.89)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l32",
+   "latex": "(8.82,3.79),(8.82,3.77),(8.79,3.77),(8.79,3.53),(8.82,3.50),(8.82,3.34),(8.85,3.31),(8.85,2.99),(8.87,2.97),(8.87,2.49),(8.85,2.46),(8.85,2.33),(8.77,2.33),(8.71,2.35),(8.71,2.38),(8.66,2.38),(8.63,2.43),(8.58,2.43),(8.55,2.49),(8.50,2.49),(8.47,2.54),(8.42,2.54),(8.39,2.59),(8.34,2.59),(8.34,2.62),(8.23,2.67),(8.21,2.73),(8.15,2.73),(8.13,2.78),(8.05,2.81),(8.05,2.83),(8.02,2.83),(8.02,2.86),(7.99,2.86),(7.99,2.89),(7.89,2.97),(7.86,3.05),(7.83,3.05),(7.83,3.10),(7.73,3.23),(7.70,3.31),(7.59,3.45),(7.51,3.61)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l33",
+   "latex": "(2.39,-8.31),(2.42,-8.37),(2.45,-8.37),(2.45,-8.42),(2.47,-8.42),(2.50,-8.53),(2.53,-8.53),(2.53,-8.58),(2.58,-8.66),(2.58,-8.71),(2.61,-8.71),(2.61,-8.77),(2.63,-8.77),(2.63,-8.82),(2.66,-8.82),(2.74,-9.11),(2.77,-9.11),(2.77,-9.19),(2.79,-9.19),(2.79,-9.25),(2.82,-9.25),(2.82,-9.38),(2.79,-9.38),(2.71,-9.30),(2.63,-9.14),(2.58,-9.11),(2.42,-8.87),(2.39,-8.87),(2.26,-8.69),(2.21,-8.66),(2.10,-8.47),(2.07,-8.47),(2.02,-8.37),(1.97,-8.34),(1.94,-8.26),(1.81,-8.10)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l34",
+   "latex": "(9.03,-9.99),(8.90,-9.89),(8.90,-9.78),(8.87,-9.78),(8.87,-9.73),(8.85,-9.73),(8.77,-9.57),(8.69,-9.49),(8.66,-9.41),(8.61,-9.38),(8.61,-9.33),(8.58,-9.33),(8.53,-9.22),(8.50,-9.22),(8.47,-9.14),(8.45,-9.14),(8.42,-9.06),(8.39,-9.06),(8.29,-8.93),(8.23,-8.85),(8.23,-8.79),(8.21,-8.79),(8.13,-8.66),(8.05,-8.61),(7.89,-8.37),(7.81,-8.31),(7.78,-8.23),(7.75,-8.23),(7.75,-8.21),(7.73,-8.21),(7.67,-8.13),(7.62,-8.10),(7.49,-7.91),(7.46,-7.91),(7.46,-7.89),(7.35,-7.81),(7.35,-7.75),(7.33,-7.75),(7.33,-7.73),(7.30,-7.73),(7.30,-7.70),(7.27,-7.70),(7.27,-7.67),(7.25,-7.67),(7.25,-7.65),(7.22,-7.65),(7.22,-7.62),(7.19,-7.62),(7.19,-7.59),(7.17,-7.59),(7.09,-7.49),(7.03,-7.49),(7.03,-7.46),(7.01,-7.46),(6.93,-7.35),(6.90,-7.35),(6.77,-7.22),(6.74,-7.22),(6.74,-7.19),(6.71,-7.19),(6.63,-7.09),(6.61,-7.09),(6.61,-7.01),(6.58,-7.03),(6.47,-7.01),(6.47,-6.98),(6.45,-6.98),(6.45,-6.95),(6.42,-6.95),(6.42,-6.93),(6.39,-6.93),(6.39,-6.90),(6.37,-6.90),(6.37,-6.87),(6.34,-6.87),(6.34,-6.85),(6.31,-6.85),(6.31,-6.82),(6.29,-6.82),(6.29,-6.79),(6.26,-6.79),(6.26,-6.77),(6.23,-6.77),(6.23,-6.74),(6.21,-6.74),(6.21,-6.71),(6.18,-6.71),(6.02,-6.55),(5.97,-6.45)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l35",
+   "latex": "(-2.65,-1.49),(-2.73,-1.49),(-2.73,-1.46),(-2.86,-1.46),(-2.89,-1.43),(-3.10,-1.38),(-3.21,-1.30),(-3.34,-1.30),(-3.37,-1.27),(-3.50,-1.25),(-3.50,-1.35),(-3.63,-1.38),(-3.71,-1.54),(-3.71,-1.70),(-3.69,-1.73),(-3.69,-2.13),(-3.66,-2.15),(-3.61,-2.45)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l36",
+   "latex": "(2.87,2.89),(2.87,2.09),(2.85,2.06),(2.85,1.77),(2.82,1.74),(2.82,1.47),(2.79,1.45),(2.79,1.26),(2.77,1.23),(2.77,1.02),(2.74,1.02),(2.74,0.91),(2.71,0.89),(2.69,0.70),(2.63,0.67),(2.63,0.65),(2.55,0.62),(2.55,0.59),(2.50,0.59),(2.37,0.41)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l37",
+   "latex": "(3.09,-0.42),(3.09,-0.37),(3.19,-0.18),(3.19,-0.13),(3.22,-0.13),(3.25,-0.07),(3.22,0.03),(3.25,0.06),(3.25,0.17),(3.27,0.19),(3.27,0.33)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l38",
+   "latex": "(-0.06,1.47),(-0.03,1.47),(-0.01,1.42),(0.10,1.34),(0.18,1.21),(0.21,1.21),(0.34,0.97),(0.39,0.89),(0.42,0.89),(0.42,0.83),(0.45,0.83),(0.47,0.75),(0.58,0.67),(0.58,0.62),(0.66,0.57),(0.66,0.51),(0.71,0.49),(0.82,0.30),(0.85,0.30),(0.90,0.19),(0.95,0.17),(0.95,0.06),(0.98,0.03),(0.95,-0.23),(0.93,-0.26),(0.93,-0.34),(0.90,-0.34),(0.90,-0.42),(0.87,-0.42),(0.87,-0.47),(0.82,-0.55),(0.82,-0.71),(0.74,-0.85)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l39",
+   "latex": "(8.98,-8.34),(8.95,-8.29),(8.90,-8.26),(8.90,-8.21),(8.85,-8.15),(8.79,-8.05),(8.79,-7.99),(8.71,-7.94),(8.71,-7.89),(8.66,-7.83),(8.61,-7.83),(8.55,-7.65),(8.50,-7.65),(8.50,-7.62),(8.47,-7.62),(8.47,-7.49),(8.45,-7.46),(8.45,-7.41),(8.42,-7.41),(8.42,-7.35),(8.39,-7.35),(8.39,-7.30),(8.37,-7.30),(8.37,-7.25),(8.34,-7.25),(8.34,-7.19),(8.31,-7.19),(8.29,-7.06),(8.26,-7.01),(8.23,-7.01),(8.15,-6.82),(8.13,-6.82),(8.13,-6.77),(8.10,-6.77),(8.10,-6.71),(8.07,-6.71),(8.05,-6.61),(8.02,-6.61),(7.97,-6.39),(7.94,-6.39),(7.94,-6.34),(7.89,-6.23),(7.86,-6.23),(7.81,-6.10),(7.78,-6.10),(7.75,-6.02),(7.73,-6.02),(7.70,-5.94),(7.59,-5.78),(7.57,-5.78),(7.54,-5.70),(7.51,-5.70),(7.51,-5.65),(7.46,-5.62),(7.41,-5.49),(7.38,-5.49),(7.38,-5.43),(7.35,-5.43),(7.09,-5.01),(7.01,-4.93),(6.87,-4.69),(6.79,-4.63),(6.63,-4.39),(6.50,-4.37),(6.50,-4.29),(6.47,-4.26),(6.47,-4.07),(6.50,-4.05),(6.53,-3.65),(6.55,-3.65),(6.55,-3.51),(6.58,-3.49),(6.58,-3.41),(6.61,-3.41),(6.61,-3.19),(6.63,-3.17),(6.63,-3.11)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l40",
+   "latex": "(5.94,3.21),(5.81,3.29),(5.81,3.31),(5.73,3.34),(5.70,3.39),(5.65,3.39),(5.65,3.42),(5.62,3.42),(5.62,3.45),(5.59,3.45),(5.57,3.50),(5.54,3.50),(5.54,3.53),(5.51,3.53),(5.51,3.55),(5.49,3.55),(5.49,3.58),(5.46,3.58),(5.46,3.61),(5.43,3.61),(5.43,3.63),(5.41,3.63),(5.41,3.66),(5.38,3.66),(5.38,3.69),(5.35,3.69),(5.35,3.71),(5.33,3.71),(5.33,3.74),(5.30,3.74),(5.30,3.77),(5.27,3.77),(5.27,3.79),(5.17,3.87),(5.17,3.93),(5.06,4.01),(5.01,4.11),(4.98,4.11),(4.95,4.19),(4.87,4.25),(4.87,4.30),(4.77,4.33),(4.77,4.41),(4.71,4.51),(4.69,4.51),(4.66,4.59),(4.63,4.59),(4.58,4.70),(4.53,4.73),(4.37,5.02),(4.34,5.02),(4.29,5.10),(4.13,5.15)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l41",
+   "latex": "(-3.13,2.97),(-3.10,3.02),(-3.10,3.13),(-3.05,3.23),(-3.05,3.31),(-3.02,3.37),(-2.99,3.37),(-2.97,3.63),(-3.13,3.63),(-3.18,3.69),(-3.18,3.77),(-2.97,3.85),(-2.94,3.95),(-2.91,3.95),(-2.75,4.27),(-2.73,4.27),(-2.73,4.33),(-2.70,4.33),(-2.70,4.38),(-2.67,4.38),(-2.67,4.43),(-2.59,4.54),(-2.57,4.65),(-2.51,4.75),(-2.49,4.75),(-2.49,4.81),(-2.46,4.81),(-2.43,4.91),(-2.41,4.91),(-2.27,5.18),(-2.25,5.18),(-2.25,5.29),(-2.22,5.34),(-2.19,5.34),(-2.19,5.45),(-2.14,5.47),(-2.14,5.53),(-2.06,5.58),(-2.06,5.63),(-2.03,5.66)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l42",
+   "latex": "(-3.10,-5.89),(-3.15,-5.86),(-3.21,-5.78),(-3.29,-5.75),(-3.29,-5.73),(-3.42,-5.65),(-3.45,-5.59),(-3.77,-5.35),(-3.77,-5.33),(-3.79,-5.33),(-3.79,-5.30),(-3.82,-5.30),(-3.98,-5.14),(-3.98,-5.11),(-4.01,-5.11),(-4.01,-5.09),(-4.03,-5.09),(-4.03,-5.06),(-4.06,-5.06),(-4.06,-5.03),(-4.09,-5.03),(-4.09,-5.01),(-4.11,-5.01),(-4.11,-4.98),(-4.22,-4.90),(-4.33,-4.74),(-4.35,-4.74),(-4.38,-4.63)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l43",
+   "latex": "(6.29,4.81),(6.34,4.67),(6.37,4.67),(6.37,4.62),(6.39,4.62),(6.39,4.57),(6.45,4.54),(6.45,4.49),(6.50,4.46),(6.50,4.41),(6.53,4.41),(6.61,4.25),(6.66,4.22),(6.66,4.17),(6.71,4.14),(6.74,4.03),(6.85,3.95),(6.87,3.87),(6.90,3.87),(6.90,3.85),(6.93,3.85),(6.93,3.82),(6.95,3.82),(6.95,3.79),(6.98,3.79),(7.11,3.66),(7.17,3.63),(7.30,3.63)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l44",
+   "latex": "(-0.54,2.33),(-0.54,2.27),(-0.49,2.19),(-0.49,2.11),(-0.46,2.11),(-0.46,2.03),(-0.43,2.03),(-0.46,2.01),(-0.46,1.87),(-0.43,1.85),(-0.38,1.63),(-0.35,1.63),(-0.35,1.55),(-0.33,1.55),(-0.33,1.50),(-0.27,1.45),(-0.09,1.45),(-0.09,1.53),(-0.11,1.58),(-0.19,1.63),(-0.19,1.69),(-0.25,1.71),(-0.25,1.77),(-0.27,1.77),(-0.27,1.82),(-0.30,1.82),(-0.30,1.87),(-0.35,1.98),(-0.41,2.01)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l45",
+   "latex": "(6.58,1.69),(6.58,1.55),(6.55,1.53),(6.55,1.10),(6.47,1.10),(6.23,1.23),(6.23,1.29),(6.18,1.34),(6.13,1.47),(6.07,1.47),(5.99,1.53),(5.99,1.55),(5.94,1.55),(5.94,1.53),(5.83,1.53),(5.83,1.55),(5.73,1.63),(5.70,1.71),(5.65,1.79),(5.62,1.79),(5.57,1.90),(5.54,1.90),(5.49,1.98),(5.49,2.03),(5.51,2.03),(5.49,2.43),(5.46,2.46),(5.46,2.51),(5.43,2.51),(5.43,2.57),(5.41,2.57),(5.38,2.62),(5.38,2.70),(5.43,2.73),(5.43,2.81),(5.41,2.81),(5.41,2.83),(5.33,2.83),(5.33,2.89),(5.30,2.89),(5.27,2.97),(5.17,3.10),(5.14,3.18),(5.11,3.18),(5.06,3.31),(5.03,3.31),(4.98,3.45),(4.95,3.45),(4.93,3.50),(4.87,3.69),(4.77,3.87),(4.71,4.14),(4.69,4.17),(4.69,4.25),(4.77,4.30)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "id": "l46",
+   "latex": "(4.23,0.11),(4.10,0.03),(4.10,0.01),(3.91,-0.05),(3.91,-0.07),(3.73,-0.07),(3.73,-0.05),(3.67,-0.05),(3.67,-0.02),(3.62,-0.02),(3.59,0.03),(3.51,0.06)",
+   "color": "#050505",
+   "fill": false,
+   "lines": true,
+   "lineWidth": 2.4,
+   "lineOpacity": 1,
+   "points": false
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(2.17,-3.10\\right),\\left(2.15,-3.24\\right),\\left(2.11,-3.37\\right),\\left(2.03,-3.47\\right),\\left(1.95,-3.53\\right),\\left(1.85,-3.55\\right),\\left(1.75,-3.53\\right),\\left(1.66,-3.47\\right),\\left(1.59,-3.37\\right),\\left(1.54,-3.24\\right),\\left(1.53,-3.10\\right),\\left(1.54,-2.96\\right),\\left(1.59,-2.83\\right),\\left(1.66,-2.73\\right),\\left(1.75,-2.67\\right),\\left(1.85,-2.65\\right),\\left(1.95,-2.67\\right),\\left(2.03,-2.73\\right),\\left(2.11,-2.83\\right),\\left(2.15,-2.96\\right)\\right)",
+   "color": "#c9c9c9",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x1"
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(2.57,-6.05\\right),\\left(2.54,-6.11\\right),\\left(2.45,-6.16\\right),\\left(2.32,-6.21\\right),\\left(2.16,-6.24\\right),\\left(1.98,-6.25\\right),\\left(1.80,-6.24\\right),\\left(1.64,-6.21\\right),\\left(1.51,-6.16\\right),\\left(1.42,-6.11\\right),\\left(1.39,-6.05\\right),\\left(1.42,-5.98\\right),\\left(1.51,-5.93\\right),\\left(1.64,-5.88\\right),\\left(1.80,-5.86\\right),\\left(1.98,-5.85\\right),\\left(2.16,-5.86\\right),\\left(2.32,-5.88\\right),\\left(2.45,-5.93\\right),\\left(2.54,-5.98\\right)\\right)",
+   "color": "#b3b3b3",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x2"
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.78,-0.99\\right),\\left(-1.80,-1.09\\right),\\left(-1.84,-1.17\\right),\\left(-1.92,-1.25\\right),\\left(-2.02,-1.31\\right),\\left(-2.14,-1.34\\right),\\left(-2.26,-1.35\\right),\\left(-2.38,-1.34\\right),\\left(-2.50,-1.31\\right),\\left(-2.60,-1.25\\right),\\left(-2.68,-1.17\\right),\\left(-2.72,-1.09\\right),\\left(-2.74,-0.99\\right),\\left(-2.72,-0.90\\right),\\left(-2.68,-0.81\\right),\\left(-2.60,-0.74\\right),\\left(-2.50,-0.68\\right),\\left(-2.38,-0.65\\right),\\left(-2.26,-0.63\\right),\\left(-2.14,-0.65\\right),\\left(-2.02,-0.68\\right),\\left(-1.92,-0.74\\right),\\left(-1.84,-0.81\\right),\\left(-1.80,-0.90\\right)\\right)",
+   "color": "#8a8a8a",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x3"
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(-2.10,-0.93\\right),\\left(-2.11,-0.99\\right),\\left(-2.14,-1.04\\right),\\left(-2.18,-1.09\\right),\\left(-2.24,-1.12\\right),\\left(-2.30,-1.13\\right),\\left(-2.36,-1.12\\right),\\left(-2.42,-1.09\\right),\\left(-2.46,-1.04\\right),\\left(-2.49,-0.99\\right),\\left(-2.50,-0.93\\right),\\left(-2.49,-0.86\\right),\\left(-2.46,-0.81\\right),\\left(-2.42,-0.76\\right),\\left(-2.36,-0.74\\right),\\left(-2.30,-0.73\\right),\\left(-2.24,-0.74\\right),\\left(-2.18,-0.76\\right),\\left(-2.14,-0.81\\right),\\left(-2.11,-0.86\\right)\\right)",
+   "color": "#2b2b2b",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x4"
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(-1.89,-0.82\\right),\\left(-1.90,-0.85\\right),\\left(-1.93,-0.88\\right),\\left(-1.97,-0.90\\right),\\left(-2.02,-0.90\\right),\\left(-2.06,-0.88\\right),\\left(-2.09,-0.85\\right),\\left(-2.10,-0.82\\right),\\left(-2.09,-0.79\\right),\\left(-2.06,-0.76\\right),\\left(-2.02,-0.74\\right),\\left(-1.97,-0.74\\right),\\left(-1.93,-0.76\\right),\\left(-1.90,-0.79\\right)\\right)",
+   "color": "#fafafa",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x5"
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(4.13,0.33\\right),\\left(4.11,0.23\\right),\\left(4.08,0.15\\right),\\left(4.02,0.07\\right),\\left(3.94,0.01\\right),\\left(3.85,-0.02\\right),\\left(3.75,-0.03\\right),\\left(3.66,-0.02\\right),\\left(3.57,0.01\\right),\\left(3.49,0.07\\right),\\left(3.43,0.15\\right),\\left(3.39,0.23\\right),\\left(3.38,0.33\\right),\\left(3.39,0.42\\right),\\left(3.43,0.51\\right),\\left(3.49,0.58\\right),\\left(3.57,0.64\\right),\\left(3.66,0.67\\right),\\left(3.75,0.69\\right),\\left(3.85,0.67\\right),\\left(3.94,0.64\\right),\\left(4.02,0.58\\right),\\left(4.08,0.51\\right),\\left(4.11,0.42\\right)\\right)",
+   "color": "#8f8f8f",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x6"
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(3.86,0.29\\right),\\left(3.85,0.23\\right),\\left(3.83,0.18\\right),\\left(3.79,0.15\\right),\\left(3.75,0.12\\right),\\left(3.70,0.11\\right),\\left(3.65,0.12\\right),\\left(3.61,0.15\\right),\\left(3.57,0.18\\right),\\left(3.55,0.23\\right),\\left(3.54,0.29\\right),\\left(3.55,0.34\\right),\\left(3.57,0.39\\right),\\left(3.61,0.43\\right),\\left(3.65,0.45\\right),\\left(3.70,0.46\\right),\\left(3.75,0.45\\right),\\left(3.79,0.43\\right),\\left(3.83,0.39\\right),\\left(3.85,0.34\\right)\\right)",
+   "color": "#222222",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x7"
+  },
+  {
+   "latex": "\\operatorname{polygon}\\left(\\left(4.07,0.51\\right),\\left(4.06,0.47\\right),\\left(4.03,0.44\\right),\\left(3.99,0.42\\right),\\left(3.94,0.42\\right),\\left(3.90,0.44\\right),\\left(3.87,0.47\\right),\\left(3.86,0.51\\right),\\left(3.87,0.55\\right),\\left(3.90,0.59\\right),\\left(3.94,0.60\\right),\\left(3.99,0.60\\right),\\left(4.03,0.59\\right),\\left(4.06,0.55\\right)\\right)",
+   "color": "#fafafa",
+   "fill": true,
+   "fillOpacity": 1,
+   "lines": false,
+   "points": false,
+   "id": "x8"
+  },
+  {
+   "latex": "(-3.01,-0.75),(-2.63,-0.61),(-2.19,-0.54),(-1.75,-0.55),(-1.38,-0.67)",
+   "color": "#060606",
+   "fill": false,
+   "lines": true,
+   "points": false,
+   "lineWidth": 3.4,
+   "lineOpacity": 1,
+   "id": "x9"
+  },
+  {
+   "latex": "(-2.95,-1.26),(-2.55,-1.41),(-2.05,-1.38),(-1.59,-1.21)",
+   "color": "#1a1a1a",
+   "fill": false,
+   "lines": true,
+   "points": false,
+   "lineWidth": 2.2,
+   "lineOpacity": 1,
+   "id": "x10"
+  },
+  {
+   "latex": "(3.05,0.53),(3.42,0.70),(3.87,0.79),(4.34,0.86),(4.62,0.81)",
+   "color": "#060606",
+   "fill": false,
+   "lines": true,
+   "points": false,
+   "lineWidth": 3.4,
+   "lineOpacity": 1,
+   "id": "x11"
+  },
+  {
+   "latex": "(3.39,-0.15),(3.79,-0.26),(4.22,-0.17),(4.54,0.05)",
+   "color": "#1a1a1a",
+   "fill": false,
+   "lines": true,
+   "points": false,
+   "lineWidth": 2.2,
+   "lineOpacity": 1,
+   "id": "x12"
+  },
+  {
+   "latex": "(0.67,-5.63),(1.07,-5.33),(1.61,-5.18),(2.14,-5.11),(2.65,-5.07)",
+   "color": "#111111",
+   "fill": false,
+   "lines": true,
+   "points": false,
+   "lineWidth": 3.0,
+   "lineOpacity": 1,
+   "id": "x13"
+  },
+  {
+   "latex": "(0.75,-5.55),(1.21,-5.58),(1.74,-5.47),(2.21,-5.31),(2.62,-5.17)",
+   "color": "#222222",
+   "fill": false,
+   "lines": true,
+   "points": false,
+   "lineWidth": 2.0,
+   "lineOpacity": 1,
+   "id": "x14"
+  }
+ ],
+ "settings": {
+  "showGrid": false,
+  "showXAxis": false,
+  "showYAxis": false,
+  "showAxisNumbers": false,
+  "showBorder": false,
+  "showZoomButtons": false,
+  "showResetButton": false,
+  "showSettingsMenu": false,
+  "showExpressionList": false,
+  "showKeypad": false
+ }
+}
