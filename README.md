@@ -1,2 +1,3 @@
-# desmos-art-viewer
-Interactive Desmos viewer for a vectorized anime portrait (100 expressions)
+# Desmos Art Viewer
+
+Interactive viewer for a 100-expression Desmos portrait.
