@@ -1092,7 +1092,7 @@
         var min = Number(s.min == null ? -10 : s.min), max = Number(s.max == null ? 10 : s.max), step = Number(s.step == null ? 0.1 : s.step);
         if (isFinite(min) && isFinite(max) && isFinite(step) && max > min && step > 0) e.sliderBounds = { min: String(min), max: String(max), step: String(step) };
       }
-      ['lineOpacity', 'fillOpacity', 'lineWidth', 'pointSize', 'points', 'showLabel', 'label'].forEach(function (k) { if (item[k] !== undefined) e[k] = item[k]; });
+      ['lineOpacity', 'fillOpacity', 'lineWidth', 'pointSize', 'points', 'lines', 'showLabel', 'label'].forEach(function (k) { if (item[k] !== undefined) e[k] = item[k]; });
       out.push(e);
     });
     if (out.length) calc.setExpressions(out);
